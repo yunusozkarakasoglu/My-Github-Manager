@@ -17,7 +17,7 @@ GitHub star'larını ve kategori (Lists) üyeliklerini otomatik çeker, tarayıc
 
 ## ℹ️ Bu Repo Nedir?
 
-**My GitHub Manager**, GitHub'da star'ladığım tüm repoları **süzülmüş, kategorize edilmiş ve aranabilir** bir kütüphaneye dönüştüren kişisel bir araç deposudur. GitHub'ın dağınık star listesi yerine; kullanım amacına göre 16 kategoriye ayrılmış, **tamamı açık kaynak + ücretsiz + kaliteli** repolardan oluşan bir koleksiyon sunar.
+**My GitHub Manager**, GitHub'da star'ladığım tüm repoları **süzülmüş, kategorize edilmiş ve aranabilir** bir kütüphaneye dönüştüren kişisel bir araç deposudur. GitHub'ın dağınık star listesi yerine; kullanım amacına göre 16 kategoriye ayrılmış (2026-12 kişisel ilgi alanlarına göre yeniden kurgulandı), **tamamı açık kaynak + ücretsiz + kaliteli** repolardan oluşan bir koleksiyon sunar.
 
 ### 🎯 Ne İşe Yarar?
 

@@ -43,6 +43,7 @@ Asistan (pi coding agent) bu repoyu açtığında AŞAĞIDAKİ kurallara uyar.
 | `ceviri.py` | Yerel çeviri aracı (NLLB via CTranslate2) — rapor açıklamalarını Türkçeye çevirir |
 | `~/Github-My-Katalog/Raporlar/.ceviriler.json` | Çeviri önbelleği (aynı metin tekrar çevrilmez) |
 | `~/Github-My-Katalog/Raporlar/.data-onceki.json` | 📈 Trend yedeği — `guncelle.py --fetch` eski data.json'u buraya kopyalar (yıldız artışı analizi) |
+| `Raporlar/` | 📤 Günlük rapor arşivi — repo İÇİNDE, `.gitignore` ile git dışında |
 | `assets/` | README görselleri |
 
 ## 🤖 Etiket Mantığı
@@ -54,7 +55,7 @@ Etiketler `guncelle.py`/`tara.py`/`ara.py` içindeki `KEYWORD_TAGS` listesiyle �
 ## ⛔ Süzme Kriterleri (öneri yaparken)
 
 - Yalnızca **OSI onaylı, tamamen açık kaynak + ücretsiz** lisanslar (MIT, Apache, GPL, AGPL, MPL, BSD, CC0, Unlicense...)
-- 🗂️ **Kategori sistemi: 16 kategori** (2026-12 yeniden kurgulandı) — tara.py QUERIES ile senkron: AI & LLM Dünyası, Pi Ekosistemi, Kodlama Araçları, React Web & Mobil, Web Sitesi Kurma, ERP & Otomasyon, E-Ticaret, Kripto-Borsa-Yatırım, Görsel-Video-Ses-Animasyon, 2D-3D Modelleme & Teknik Resim, Veritabanı & CMS, Proje Yönetimi & Takip, Bilgisayar & İşletim Sistemi, Açık Kaynak Takip, Kütüphane-Arşiv-Bilgi Yönetimi, Arama & RSS
+- 🗂️ **Kategori sistemi: 16 liste / 14 tarama kategorisi** (2026-12 yeniden kurgulandı) — tara.py QUERIES ile senkron: Pi Ekosistemi(66), 2D-3D Modelleme & Teknik Resim(57), Web & E-Ticaret Uygulamaları(34), Görsel-Video-Ses-Animasyon(31), Proje Yönetimi & Takip(30), İşletme Uygulamaları(25), Doküman Ofis & PDF(23), Chat-Team Talk(22), React Web & Mobil(12), Not & Kişisel Uygulamalar(10), Arama & RSS(8), Kripto-Borsa-Yatırım(1), Bilgisayar & İşletim Sistemi(2) + boş: Kodlama Araçları, AI & LLM Dünyası, Açık Kaynak Takip
 - Arşivlenmiş repolar **hariç**
 - 🚫 **Spam/korsan kara listesi** (`tara.py` `BAD_PATTERNS`): crack, keygen, "free-desktop" sahte AI uygulamaları, `.git-` desenli isimler, bahis/kumar, xxx vb. otomatik elenir — asla önerme
 - Yıldız tek kriter değil: küçük ama değerli niş repolar da önerilir

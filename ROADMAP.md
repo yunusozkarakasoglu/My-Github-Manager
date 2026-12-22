@@ -4,6 +4,7 @@
 > Kullanıcı yeni bir fikir verdiğinde buraya eklenir; tamamlananlar ✅ ile işaretlenir.
 
 ## 🚦 Durum
+- [x] **Kategori sistemi final: 16 liste** — Web&E-Ticaret birleşti, İşletme Uygulamaları (ad), Not & Kişisel Uygulamalar (yeni: finans+not), Kütüphane-Arşiv dağıtıldı+silindi, Veritabanı & CMS silindi, eski Terminal/İK&CRM/Diğer Araçlar temizlendi (~70 repo unstar)
 - [x] **16 kategori sistemi** — GitHub Lists yeniden kurgulandı (eski 25 liste silindi, 158 repo unstar), tara.py QUERIES + rapor PICK_RULES ilgi alanlarına uyarlandı
 - [x] **Son tarama tarihi hatırlama** — `.son-tarama.json` ile zincirleme tarama (kaçıran repo yok)
 - [x] **Repo yeniden adlandırma** — star-katalog → My-Github-Manager
