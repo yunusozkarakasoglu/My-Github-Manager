@@ -4,6 +4,7 @@
 > Kullanıcı yeni bir fikir verdiğinde buraya eklenir; tamamlananlar ✅ ile işaretlenir.
 
 ## 🚦 Durum
+- [x] **16 kategori sistemi** — GitHub Lists yeniden kurgulandı (eski 25 liste silindi, 158 repo unstar), tara.py QUERIES + rapor PICK_RULES ilgi alanlarına uyarlandı
 - [x] **Son tarama tarihi hatırlama** — `.son-tarama.json` ile zincirleme tarama (kaçıran repo yok)
 - [x] **Repo yeniden adlandırma** — star-katalog → My-Github-Manager
 - [x] **AGENTS.md asistan sözleşmesi** — komut dili + davranış kuralları

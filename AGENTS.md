@@ -54,6 +54,7 @@ Etiketler `guncelle.py`/`tara.py`/`ara.py` içindeki `KEYWORD_TAGS` listesiyle �
 ## ⛔ Süzme Kriterleri (öneri yaparken)
 
 - Yalnızca **OSI onaylı, tamamen açık kaynak + ücretsiz** lisanslar (MIT, Apache, GPL, AGPL, MPL, BSD, CC0, Unlicense...)
+- 🗂️ **Kategori sistemi: 16 kategori** (2026-12 yeniden kurgulandı) — tara.py QUERIES ile senkron: AI & LLM Dünyası, Pi Ekosistemi, Kodlama Araçları, React Web & Mobil, Web Sitesi Kurma, ERP & Otomasyon, E-Ticaret, Kripto-Borsa-Yatırım, Görsel-Video-Ses-Animasyon, 2D-3D Modelleme & Teknik Resim, Veritabanı & CMS, Proje Yönetimi & Takip, Bilgisayar & İşletim Sistemi, Açık Kaynak Takip, Kütüphane-Arşiv-Bilgi Yönetimi, Arama & RSS
 - Arşivlenmiş repolar **hariç**
 - 🚫 **Spam/korsan kara listesi** (`tara.py` `BAD_PATTERNS`): crack, keygen, "free-desktop" sahte AI uygulamaları, `.git-` desenli isimler, bahis/kumar, xxx vb. otomatik elenir — asla önerme
 - Yıldız tek kriter değil: küçük ama değerli niş repolar da önerilir
