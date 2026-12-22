@@ -1,22 +1,23 @@
 {
  "updated": "2026-12-22",
  "lists": [
-  "🗂️ Dosya & Belge Yönetimi",
-  "🔒 2D - 3D Uygulama ve Paketler",
-  "🧪 Diğer Araçlar",
-  "🏢 ERP & İşletme Yazılımları",
+  "💻 Bilgisayar & İşletim Sistemi",
+  "💰 Kripto-Borsa-Yatırım",
+  "📚 Kütüphane-Arşiv-Bilgi Yönetimi",
+  "⚛️ React Web & Mobil Uygulama",
+  "🛒 E-Ticaret Sistemleri",
+  "📊 Proje Yönetimi & Takip",
+  "🌐 Web Sitesi & Uygulama Kurma",
+  "🎨 Görsel-Video-Ses-Animasyon",
+  "🏢 ERP & İşletme Otomasyon",
+  "🖥️ 2D-3D Modelleme & Teknik Resim",
+  "🔬 Açık Kaynak Takip & Araçlar",
+  "🗄️ Veritabanı & CMS",
+  "💻 Kodlama & Geliştirici Araçları",
+  "🧠 AI & LLM Dünyası",
   "🧩 Pi Coding Agent Ekosistemi",
-  "🖥 Ai IDE Arayüz - Terminal",
-  "🌐 Web Sitesi Oluşturucu",
-  "🎨 UI Kütüphaneleri & Tasarım",
-  "📊 Proje Yönetimi & Çalışma Alan",
-  "🎬 Ses & Müzik & Video",
-  "🛍 Shopify-Etsy-Ebay-Amazon",
   "🔍 Arama & RSS",
-  "🧑‍💼 İK & CRM",
   "🧪 Chat - Team Talk",
-  "🛒 E-Ticaret",
-  "💰 Finans & Bütçe",
   "📝 Doküman, Ofis & PDF"
  ],
  "repos": [
@@ -25,7 +26,7 @@
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "lang": "",
-   "stars": 144161,
+   "stars": 144266,
    "license": "MIT",
    "topics": [
     "awesome-list",
@@ -40,8 +41,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu",
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "Ajan"
@@ -52,13 +52,12 @@
    "url": "https://github.com/earendil-works/pi",
    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "lang": "TypeScript",
-   "stars": 128357,
+   "stars": 128450,
    "license": "MIT",
    "topics": [],
    "pushed": "2026-12-22",
    "cats": [
-    "🧩 Pi Coding Agent Ekosistemi",
-    "🖥 Ai IDE Arayüz - Terminal"
+    "🧩 Pi Coding Agent Ekosistemi"
    ],
    "tags": [
     "AI",
@@ -75,7 +74,7 @@
    "url": "https://github.com/nexu-io/open-design",
    "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
    "lang": "TypeScript",
-   "stars": 113103,
+   "stars": 113117,
    "license": "Apache-2.0",
    "topics": [
     "agent-skills",
@@ -101,7 +100,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "AI",
@@ -116,42 +115,11 @@
    ]
   },
   {
-   "name": "google-gemini/gemini-cli",
-   "url": "https://github.com/google-gemini/gemini-cli",
-   "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-   "lang": "TypeScript",
-   "stars": 110184,
-   "license": "Apache-2.0",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "cli",
-    "gemini",
-    "gemini-api",
-    "mcp-client",
-    "mcp-server"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "API",
-    "Ajan",
-    "Açık Kaynak",
-    "CLI",
-    "MCP",
-    "Terminal",
-    "TypeScript"
-   ]
-  },
-  {
    "name": "mui/material-ui",
    "url": "https://github.com/mui/material-ui",
    "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
    "lang": "JavaScript",
-   "stars": 99549,
+   "stars": 99548,
    "license": "MIT",
    "topics": [
     "design-system",
@@ -162,7 +130,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "Go",
@@ -175,7 +143,7 @@
    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
    "desc": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
    "lang": "TypeScript",
-   "stars": 99495,
+   "stars": 99517,
    "license": "NOASSERTION",
    "topics": [
     "docker",
@@ -194,7 +162,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Docker",
@@ -209,7 +177,7 @@
    "url": "https://github.com/PaddlePaddle/PaddleOCR",
    "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
    "lang": "Python",
-   "stars": 94831,
+   "stars": 94841,
    "license": "Apache-2.0",
    "topics": [
     "ai4science",
@@ -228,7 +196,7 @@
    ],
    "pushed": "2026-12-03",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
@@ -246,7 +214,7 @@
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
    "lang": "Python",
-   "stars": 90378,
+   "stars": 90417,
    "license": "AGPL-3.0",
    "topics": [
     "agent",
@@ -271,7 +239,7 @@
    ],
    "pushed": "2026-12-18",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -289,7 +257,7 @@
    "url": "https://github.com/storytold/photocraft",
    "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
    "lang": "Rust",
-   "stars": 85531,
+   "stars": 85545,
    "license": "Apache-2.0",
    "topics": [
     "art",
@@ -302,7 +270,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -316,7 +284,7 @@
    "url": "https://github.com/toeverything/AFFiNE",
    "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
    "lang": "TypeScript",
-   "stars": 83201,
+   "stars": 83204,
    "license": "NOASSERTION",
    "topics": [
     "app",
@@ -340,7 +308,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
@@ -357,7 +325,7 @@
    "url": "https://github.com/remotion-dev/remotion",
    "desc": "🎥      Make videos programmatically with React",
    "lang": "TypeScript",
-   "stars": 80908,
+   "stars": 80947,
    "license": "NOASSERTION",
    "topics": [
     "javascript",
@@ -366,7 +334,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "React",
@@ -379,7 +347,7 @@
    "url": "https://github.com/AppFlowy-IO/AppFlowy",
    "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
    "lang": "Dart",
-   "stars": 80780,
+   "stars": 80785,
    "license": "AGPL-3.0",
    "topics": [
     "blog",
@@ -397,7 +365,7 @@
    ],
    "pushed": "2026-12-11",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -411,7 +379,7 @@
    "url": "https://github.com/tesseract-ocr/tesseract",
    "desc": "Tesseract Open Source OCR Engine (main repository)",
    "lang": "C++",
-   "stars": 78040,
+   "stars": 78044,
    "license": "Apache-2.0",
    "topics": [
     "hacktoberfest",
@@ -424,7 +392,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
@@ -435,34 +403,11 @@
    ]
   },
   {
-   "name": "dani-garcia/vaultwarden",
-   "url": "https://github.com/dani-garcia/vaultwarden",
-   "desc": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-   "lang": "Rust",
-   "stars": 73090,
-   "license": "AGPL-3.0",
-   "topics": [
-    "bitwarden",
-    "bitwarden-rs",
-    "docker",
-    "rocket",
-    "rust",
-    "vaultwarden"
-   ],
-   "pushed": "2026-12-20",
-   "cats": [],
-   "tags": [
-    "Docker",
-    "Form",
-    "Rust"
-   ]
-  },
-  {
    "name": "usememos/memos",
    "url": "https://github.com/usememos/memos",
    "desc": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
    "lang": "Go",
-   "stars": 65243,
+   "stars": 65244,
    "license": "MIT",
    "topics": [
     "docker",
@@ -482,7 +427,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Açık Kaynak",
@@ -498,7 +443,7 @@
    "url": "https://github.com/marktext/marktext",
    "desc": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
    "lang": "TypeScript",
-   "stars": 65200,
+   "stars": 65199,
    "license": "MIT",
    "topics": [
     "editor",
@@ -528,7 +473,7 @@
    "url": "https://github.com/makeplane/plane",
    "desc": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
    "lang": "TypeScript",
-   "stars": 64539,
+   "stars": 64545,
    "license": "AGPL-3.0",
    "topics": [
     "boards",
@@ -554,7 +499,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Açık Kaynak",
@@ -575,7 +520,7 @@
    "url": "https://github.com/penpot/penpot",
    "desc": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
    "lang": "Clojure",
-   "stars": 63690,
+   "stars": 63692,
    "license": "MPL-2.0",
    "topics": [
     "clojure",
@@ -588,7 +533,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "Açık Kaynak",
@@ -601,7 +546,7 @@
    "url": "https://github.com/jellyfin/jellyfin",
    "desc": "The Free Software Media System - Server Backend & API",
    "lang": "C#",
-   "stars": 60800,
+   "stars": 60805,
    "license": "GPL-2.0",
    "topics": [
     "csharp",
@@ -611,7 +556,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "API",
@@ -620,38 +565,11 @@
    ]
   },
   {
-   "name": "aaif-goose/goose",
-   "url": "https://github.com/aaif-goose/goose",
-   "desc": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-   "lang": "Rust",
-   "stars": 58051,
-   "license": "Apache-2.0",
-   "topics": [
-    "acp",
-    "ai",
-    "ai-agents",
-    "mcp"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "Açık Kaynak",
-    "Go",
-    "LLM",
-    "MCP",
-    "Rust"
-   ]
-  },
-  {
    "name": "laurent22/joplin",
    "url": "https://github.com/laurent22/joplin",
    "desc": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
    "lang": "TypeScript",
-   "stars": 57782,
+   "stars": 57781,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -675,7 +593,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "CLI",
@@ -691,7 +609,7 @@
    "url": "https://github.com/odoo/odoo",
    "desc": "Odoo. Open Source Apps To Grow Your Business.",
    "lang": "Python",
-   "stars": 56634,
+   "stars": 56636,
    "license": "NOASSERTION",
    "topics": [
     "apps",
@@ -704,7 +622,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -713,27 +631,11 @@
    ]
   },
   {
-   "name": "storytold/craft-anything",
-   "url": "https://github.com/storytold/craft-anything",
-   "desc": "Craft Anything: understand how any software works, and craft your own.",
-   "lang": "Rust",
-   "stars": 54918,
-   "license": "Apache-2.0",
-   "topics": [],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Rust"
-   ]
-  },
-  {
    "name": "hiroi-sora/Umi-OCR",
    "url": "https://github.com/hiroi-sora/Umi-OCR",
    "desc": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
    "lang": "Python",
-   "stars": 49652,
+   "stars": 49654,
    "license": "MIT",
    "topics": [
     "ocr",
@@ -746,7 +648,7 @@
    ],
    "pushed": "2025-11-20",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "OCR",
@@ -759,7 +661,7 @@
    "url": "https://github.com/paperless-ngx/paperless-ngx",
    "desc": "A community-supported supercharged document management system: scan, index and archive all your documents",
    "lang": "Python",
-   "stars": 49544,
+   "stars": 49554,
    "license": "GPL-3.0",
    "topics": [
     "ai",
@@ -777,7 +679,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
@@ -793,7 +695,7 @@
    "url": "https://github.com/siyuan-note/siyuan",
    "desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
    "lang": "TypeScript",
-   "stars": 47794,
+   "stars": 47796,
    "license": "AGPL-3.0",
    "topics": [
     "ai-agent",
@@ -809,8 +711,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi",
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
@@ -855,89 +756,11 @@
    ]
   },
   {
-   "name": "sxyazi/yazi",
-   "url": "https://github.com/sxyazi/yazi",
-   "desc": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
-   "lang": "Rust",
-   "stars": 44251,
-   "license": "MIT",
-   "topics": [
-    "android",
-    "asyncio",
-    "cli",
-    "command-line",
-    "concurrency",
-    "cross-platform",
-    "developer-tools",
-    "file-explorer",
-    "file-manager",
-    "filesystem",
-    "linux",
-    "macos",
-    "neovim",
-    "productivity",
-    "rust",
-    "terminal",
-    "tui",
-    "vim",
-    "windows"
-   ],
-   "pushed": "2026-12-20",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "CLI",
-    "Form",
-    "Neovim",
-    "Rust",
-    "TUI",
-    "Terminal"
-   ]
-  },
-  {
-   "name": "GyulyVGC/sniffnet",
-   "url": "https://github.com/GyulyVGC/sniffnet",
-   "desc": "Comfortably monitor your network traffic 🕵️‍♂️",
-   "lang": "Rust",
-   "stars": 44154,
-   "license": "Apache-2.0",
-   "topics": [
-    "app",
-    "application",
-    "cybersecurity",
-    "gui",
-    "iced",
-    "ip-geolocation",
-    "ipfix",
-    "linux",
-    "macos",
-    "network",
-    "network-monitoring",
-    "networking",
-    "packet-capture",
-    "packet-sniffer",
-    "pcap",
-    "rust",
-    "security",
-    "tool",
-    "utility",
-    "windows"
-   ],
-   "pushed": "2026-12-19",
-   "cats": [],
-   "tags": [
-    "Ağ",
-    "Güvenlik",
-    "Rust"
-   ]
-  },
-  {
    "name": "frappe/erpnext",
    "url": "https://github.com/frappe/erpnext",
    "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
    "lang": "Python",
-   "stars": 42369,
+   "stars": 42371,
    "license": "GPL-3.0",
    "topics": [
     "accounting",
@@ -959,7 +782,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -976,7 +799,7 @@
    "url": "https://github.com/halo-dev/halo",
    "desc": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
    "lang": "Java",
-   "stars": 40820,
+   "stars": 40823,
    "license": "GPL-3.0",
    "topics": [
     "blog",
@@ -989,7 +812,7 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "CMS",
@@ -1001,7 +824,7 @@
    "url": "https://github.com/searxng/searxng",
    "desc": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
    "lang": "Python",
-   "stars": 40743,
+   "stars": 40748,
    "license": "AGPL-3.0",
    "topics": [
     "bing",
@@ -1037,7 +860,7 @@
    "url": "https://github.com/ahujasid/mcp-for-blender",
    "desc": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
    "lang": "Python",
-   "stars": 40682,
+   "stars": 40719,
    "license": "GPL-3.0",
    "topics": [
     "3d-modeling",
@@ -1054,7 +877,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -1069,7 +892,7 @@
    "url": "https://github.com/mattermost/mattermost",
    "desc": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..",
    "lang": "TypeScript",
-   "stars": 39930,
+   "stars": 39933,
    "license": "NOASSERTION",
    "topics": [
     "collaboration",
@@ -1097,7 +920,7 @@
    "url": "https://github.com/Anil-matcha/Open-Generative-AI",
    "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
    "lang": "JavaScript",
-   "stars": 39779,
+   "stars": 39805,
    "license": "MIT",
    "topics": [
     "ai-image-generation",
@@ -1123,7 +946,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -1140,7 +963,7 @@
    "url": "https://github.com/TriliumNext/Trilium",
    "desc": "Build your personal knowledge base with Trilium Notes",
    "lang": "TypeScript",
-   "stars": 39627,
+   "stars": 39630,
    "license": "AGPL-3.0",
    "topics": [
     "electron",
@@ -1165,7 +988,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Graf",
@@ -1175,42 +998,11 @@
    ]
   },
   {
-   "name": "blakeblackshear/frigate",
-   "url": "https://github.com/blakeblackshear/frigate",
-   "desc": "NVR with realtime local object detection for IP cameras",
-   "lang": "Python",
-   "stars": 38839,
-   "license": "MIT",
-   "topics": [
-    "ai",
-    "camera",
-    "google-coral",
-    "home-assistant",
-    "home-automation",
-    "homeautomation",
-    "mqtt",
-    "nvr",
-    "object-detection",
-    "realtime",
-    "rtsp",
-    "tensorflow"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [],
-   "tags": [
-    "AI",
-    "Go",
-    "Kamera",
-    "Otomasyon",
-    "Python"
-   ]
-  },
-  {
    "name": "medusajs/medusa",
    "url": "https://github.com/medusajs/medusa",
    "desc": "The world's most flexible commerce platform for agents and developers",
    "lang": "TypeScript",
-   "stars": 37835,
+   "stars": 37836,
    "license": "NOASSERTION",
    "topics": [
     "ai-coding",
@@ -1227,7 +1019,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -1243,7 +1035,7 @@
    "url": "https://github.com/FreeCAD/FreeCAD",
    "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
    "lang": "C++",
-   "stars": 36801,
+   "stars": 36810,
    "license": "LGPL-2.1",
    "topics": [
     "3d",
@@ -1265,7 +1057,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
@@ -1278,7 +1070,7 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "lang": "Rust",
-   "stars": 35831,
+   "stars": 35964,
    "license": "GPL-3.0",
    "topics": [
     "3d",
@@ -1292,7 +1084,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -1308,7 +1100,7 @@
    "url": "https://github.com/iOfficeAI/OfficeCLI",
    "desc": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
    "lang": "C#",
-   "stars": 34212,
+   "stars": 34217,
    "license": "Apache-2.0",
    "topics": [
     "agent",
@@ -1346,7 +1138,7 @@
    "url": "https://github.com/mantinedev/mantine",
    "desc": "A fully featured React components library",
    "lang": "TypeScript",
-   "stars": 32138,
+   "stars": 32139,
    "license": "MIT",
    "topics": [
     "dark-mode",
@@ -1358,7 +1150,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "React",
@@ -1380,7 +1172,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "React",
@@ -1393,7 +1185,7 @@
    "url": "https://github.com/actualbudget/actual",
    "desc": "A local-first personal finance app",
    "lang": "TypeScript",
-   "stars": 30986,
+   "stars": 30992,
    "license": "MIT",
    "topics": [
     "budgeting",
@@ -1403,7 +1195,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Bütçe",
@@ -1416,7 +1208,7 @@
    "url": "https://github.com/jitsi/jitsi-meet",
    "desc": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
    "lang": "TypeScript",
-   "stars": 30483,
+   "stars": 30482,
    "license": "Apache-2.0",
    "topics": [
     "debian",
@@ -1444,7 +1236,7 @@
    "url": "https://github.com/bagisto/bagisto",
    "desc": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
    "lang": "PHP",
-   "stars": 28596,
+   "stars": 28601,
    "license": "MIT",
    "topics": [
     "b2b-ecommerce",
@@ -1470,7 +1262,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -1488,7 +1280,7 @@
    "url": "https://github.com/hcengineering/platform",
    "desc": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
    "lang": "TypeScript",
-   "stars": 28372,
+   "stars": 28373,
    "license": "EPL-2.0",
    "topics": [
     "applicant-tracking-system",
@@ -1509,7 +1301,7 @@
    ],
    "pushed": "2026-11-09",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "CRM",
@@ -1524,7 +1316,7 @@
    "url": "https://github.com/GraphiteEditor/Graphite",
    "desc": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
    "lang": "Rust",
-   "stars": 28338,
+   "stars": 28340,
    "license": "Apache-2.0",
    "topics": [
     "2d-graphics",
@@ -1549,7 +1341,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Graf",
@@ -1558,44 +1350,11 @@
    ]
   },
   {
-   "name": "lissy93/dashy",
-   "url": "https://github.com/lissy93/dashy",
-   "desc": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
-   "lang": "Vue",
-   "stars": 27266,
-   "license": "MIT",
-   "topics": [
-    "awesome",
-    "dashboard",
-    "docker",
-    "homelab",
-    "homepage",
-    "mit",
-    "nodejs",
-    "organization",
-    "productivity",
-    "pwa",
-    "self-hosted",
-    "startpage",
-    "vue"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Dashboard",
-    "Docker",
-    "Self-host",
-    "Vue"
-   ]
-  },
-  {
    "name": "mattermost-community/focalboard",
    "url": "https://github.com/mattermost-community/focalboard",
    "desc": "Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.",
    "lang": "TypeScript",
-   "stars": 26588,
+   "stars": 26587,
    "license": "NOASSERTION",
    "topics": [
     "asana",
@@ -1611,7 +1370,7 @@
    ],
    "pushed": "2026-05-18",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Açık Kaynak",
@@ -1622,43 +1381,11 @@
    ]
   },
   {
-   "name": "GrapesJS/grapesjs",
-   "url": "https://github.com/GrapesJS/grapesjs",
-   "desc": "Free and Open source Web Builder Framework. Next generation tool for building templates without coding",
-   "lang": "TypeScript",
-   "stars": 26533,
-   "license": "NOASSERTION",
-   "topics": [
-    "drag-and-drop",
-    "framework",
-    "no-code",
-    "nocode",
-    "page-builder",
-    "site-builder",
-    "site-generator",
-    "template-builder",
-    "ui-builder",
-    "web-builder",
-    "web-builder-framework",
-    "website-builder"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🌐 Web Sitesi Oluşturucu"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "No-Code",
-    "RAG",
-    "TypeScript"
-   ]
-  },
-  {
    "name": "zulip/zulip",
    "url": "https://github.com/zulip/zulip",
    "desc": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
    "lang": "Python",
-   "stars": 26531,
+   "stars": 26534,
    "license": "Apache-2.0",
    "topics": [
     "apache",
@@ -1686,29 +1413,35 @@
    ]
   },
   {
-   "name": "monicahq/monica",
-   "url": "https://github.com/monicahq/monica",
-   "desc": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
-   "lang": "PHP",
-   "stars": 26130,
-   "license": "AGPL-3.0",
+   "name": "GrapesJS/grapesjs",
+   "url": "https://github.com/GrapesJS/grapesjs",
+   "desc": "Free and Open source Web Builder Framework. Next generation tool for building templates without coding",
+   "lang": "TypeScript",
+   "stars": 26533,
+   "license": "NOASSERTION",
    "topics": [
-    "crm",
-    "family",
-    "friends",
-    "laravel",
-    "php",
-    "prm",
-    "social"
+    "drag-and-drop",
+    "framework",
+    "no-code",
+    "nocode",
+    "page-builder",
+    "site-builder",
+    "site-generator",
+    "template-builder",
+    "ui-builder",
+    "web-builder",
+    "web-builder-framework",
+    "website-builder"
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🧑‍💼 İK & CRM"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
-    "Ajan",
-    "CRM",
-    "PHP"
+    "Açık Kaynak",
+    "No-Code",
+    "RAG",
+    "TypeScript"
    ]
   },
   {
@@ -1740,7 +1473,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Bütçe",
@@ -1755,7 +1488,7 @@
    "url": "https://github.com/zhouxiaoka/autoclip",
    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "lang": "Python",
-   "stars": 24835,
+   "stars": 24844,
    "license": "MIT",
    "topics": [
     "ai-agent",
@@ -1781,7 +1514,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -1799,7 +1532,7 @@
    "url": "https://github.com/magicuidesign/magicui",
    "desc": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
    "lang": "MDX",
-   "stars": 24417,
+   "stars": 24423,
    "license": "MIT",
    "topics": [
     "components",
@@ -1812,7 +1545,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "AI",
@@ -1823,108 +1556,11 @@
    ]
   },
   {
-   "name": "krayin/laravel-crm",
-   "url": "https://github.com/krayin/laravel-crm",
-   "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
-   "lang": "PHP",
-   "stars": 24400,
-   "license": "MIT",
-   "topics": [
-    "cloud",
-    "cloudhosting",
-    "crm",
-    "crm-multi-tenant-saas",
-    "crm-platform",
-    "hacktoberfest",
-    "laravel",
-    "laravel-application",
-    "laravel-crm",
-    "laravel-framework",
-    "laravel-package",
-    "opensource",
-    "opensource-crm",
-    "opensource-crm-framework",
-    "php",
-    "vue",
-    "vuejs"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "CRM",
-    "Form",
-    "PHP",
-    "Vue"
-   ]
-  },
-  {
-   "name": "fosrl/pangolin",
-   "url": "https://github.com/fosrl/pangolin",
-   "desc": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-   "lang": "TypeScript",
-   "stars": 24360,
-   "license": "NOASSERTION",
-   "topics": [
-    "ai-gateway",
-    "gateway",
-    "nat-traversal",
-    "oidc",
-    "pam",
-    "pangolin",
-    "remote-access",
-    "reverse-proxy",
-    "sase",
-    "self-hosted",
-    "single-sign-on",
-    "ssh",
-    "sso",
-    "tunneling",
-    "vpn",
-    "wireguard",
-    "wireguard-vpn",
-    "zero-trust",
-    "zero-trust-network-access",
-    "ztna"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [],
-   "tags": [
-    "AI",
-    "Açık Kaynak",
-    "Ağ",
-    "Go",
-    "Rust",
-    "Self-host",
-    "TypeScript",
-    "VPN"
-   ]
-  },
-  {
-   "name": "magnitudedev/magnitude",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "lang": "Rust",
-   "stars": 24187,
-   "license": "Apache-2.0",
-   "topics": [],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "Rust"
-   ]
-  },
-  {
    "name": "saleor/saleor",
    "url": "https://github.com/saleor/saleor",
    "desc": "Saleor Core: the high performance, composable, headless commerce API.",
    "lang": "Python",
-   "stars": 23676,
+   "stars": 23675,
    "license": "BSD-3-Clause",
    "topics": [
     "cart",
@@ -1948,7 +1584,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "API",
@@ -1965,7 +1601,7 @@
    "url": "https://github.com/docmost/docmost",
    "desc": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
    "lang": "TypeScript",
-   "stars": 22712,
+   "stars": 22714,
    "license": "AGPL-3.0",
    "topics": [
     "ai",
@@ -1991,7 +1627,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -2006,7 +1642,7 @@
    "url": "https://github.com/tangency-labs/solidcraft",
    "desc": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
    "lang": "Rust",
-   "stars": 22562,
+   "stars": 22579,
    "license": "Apache-2.0",
    "topics": [
     "3d-modeling",
@@ -2021,7 +1657,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2051,7 +1687,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -2067,7 +1703,7 @@
    "url": "https://github.com/JuneYaooo/rea-video",
    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
    "lang": "Python",
-   "stars": 21038,
+   "stars": 21077,
    "license": "Apache-2.0",
    "topics": [
     "agent-skills",
@@ -2091,7 +1727,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -2133,7 +1769,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Go",
@@ -2146,7 +1782,7 @@
    "url": "https://github.com/radix-ui/primitives",
    "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
    "lang": "TypeScript",
-   "stars": 19852,
+   "stars": 19854,
    "license": "MIT",
    "topics": [
     "accessibility",
@@ -2159,9 +1795,9 @@
     "ui-components",
     "ui-kit"
    ],
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "AI",
@@ -2175,7 +1811,7 @@
    "url": "https://github.com/opf/openproject",
    "desc": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
    "lang": "Ruby",
-   "stars": 18533,
+   "stars": 18532,
    "license": "GPL-3.0",
    "topics": [
     "agile-development",
@@ -2201,7 +1837,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -2216,7 +1852,7 @@
    "url": "https://github.com/tradingview/lightweight-charts",
    "desc": "Performant financial charts built with HTML5 canvas",
    "lang": "TypeScript",
-   "stars": 18436,
+   "stars": 18437,
    "license": "Apache-2.0",
    "topics": [
     "canvas",
@@ -2231,7 +1867,7 @@
    ],
    "pushed": "2026-12-18",
    "cats": [
-    "🧪 Diğer Araçlar"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Finans",
@@ -2249,7 +1885,7 @@
    "topics": [],
    "pushed": "2026-12-21",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "C#"
@@ -2282,7 +1918,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2298,7 +1934,7 @@
    "url": "https://github.com/OrcaSlicer/OrcaSlicer",
    "desc": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
    "lang": "C++",
-   "stars": 17009,
+   "stars": 17012,
    "license": "AGPL-3.0",
    "topics": [
     "3d-printer",
@@ -2310,7 +1946,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
@@ -2322,7 +1958,7 @@
    "url": "https://github.com/alam00000/bentopdf",
    "desc": "The Privacy First PDF Toolkit",
    "lang": "JavaScript",
-   "stars": 16791,
+   "stars": 16793,
    "license": "AGPL-3.0",
    "topics": [
     "adobe-acrobat",
@@ -2348,7 +1984,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Docker",
@@ -2365,7 +2001,7 @@
    "url": "https://github.com/steven-tey/novel",
    "desc": "Notion-style WYSIWYG editor with AI-powered autocompletion.",
    "lang": "TypeScript",
-   "stars": 16473,
+   "stars": 16472,
    "license": "Apache-2.0",
    "topics": [
     "ai-sdk",
@@ -2392,7 +2028,7 @@
    "url": "https://github.com/beetbox/beets",
    "desc": "music library manager and MusicBrainz tagger",
    "lang": "Python",
-   "stars": 16100,
+   "stars": 16099,
    "license": "MIT",
    "topics": [
     "cli",
@@ -2404,7 +2040,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -2418,7 +2054,7 @@
    "url": "https://github.com/spree/spree",
    "desc": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
    "lang": "Ruby",
-   "stars": 15900,
+   "stars": 15899,
    "license": "BSD-3-Clause",
    "topics": [
     "ai-agents",
@@ -2444,7 +2080,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -2466,7 +2102,7 @@
    "url": "https://github.com/genspark-ai/genoffice",
    "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
    "lang": "TypeScript",
-   "stars": 15681,
+   "stars": 15691,
    "license": "Apache-2.0",
    "topics": [
     "ai",
@@ -2506,35 +2142,6 @@
    ]
   },
   {
-   "name": "librespeed/speedtest",
-   "url": "https://github.com/librespeed/speedtest",
-   "desc": "Self-hosted Speed Test for HTML5 and more. Easy setup, examples, configurable, mobile friendly. Supports PHP, Node, Multiple servers, and more",
-   "lang": "JavaScript",
-   "stars": 15398,
-   "license": "LGPL-3.0",
-   "topics": [
-    "hacktoberfest",
-    "html5-speedtest",
-    "internet-speed",
-    "internet-speed-checker",
-    "librespeed",
-    "php",
-    "speedtest",
-    "web-worker",
-    "xhr"
-   ],
-   "pushed": "2026-12-18",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Hız Testi",
-    "JavaScript",
-    "Self-host",
-    "İK"
-   ]
-  },
-  {
    "name": "Radarr/Radarr",
    "url": "https://github.com/Radarr/Radarr",
    "desc": "Movie organizer/manager for usenet and torrent users.",
@@ -2553,7 +2160,7 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "C#"
@@ -2564,7 +2171,7 @@
    "url": "https://github.com/HabitRPG/habitica",
    "desc": "A habit tracker app which treats your goals like a Role Playing Game.",
    "lang": "JavaScript",
-   "stars": 14388,
+   "stars": 14387,
    "license": "NOASSERTION",
    "topics": [
     "css",
@@ -2581,7 +2188,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Go",
@@ -2610,7 +2217,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "AI",
@@ -2625,7 +2232,7 @@
    "url": "https://github.com/element-hq/element-web",
    "desc": "A glossy Matrix collaboration client for the web.",
    "lang": "TypeScript",
-   "stars": 13718,
+   "stars": 13720,
    "license": "AGPL-3.0",
    "topics": [
     "hacktoberfest",
@@ -2641,31 +2248,11 @@
    ]
   },
   {
-   "name": "trycompai/crm",
-   "url": "https://github.com/trycompai/crm",
-   "desc": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
-   "lang": "TypeScript",
-   "stars": 12512,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-11-01",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "Açık Kaynak",
-    "CRM",
-    "TypeScript"
-   ]
-  },
-  {
    "name": "aureuserp/aureuserp",
    "url": "https://github.com/aureuserp/aureuserp",
    "desc": "Free and Open Source ERP software",
    "lang": "PHP",
-   "stars": 12505,
+   "stars": 12508,
    "license": "MIT",
    "topics": [
     "accounting",
@@ -2691,7 +2278,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -2738,7 +2325,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "CLI",
@@ -2767,7 +2354,7 @@
    ],
    "pushed": "2026-12-08",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -2785,7 +2372,7 @@
    "url": "https://github.com/openscad/openscad",
    "desc": "OpenSCAD - The Programmers Solid 3D CAD Modeller  ",
    "lang": "C++",
-   "stars": 10958,
+   "stars": 10961,
    "license": "NOASSERTION",
    "topics": [
     "3d",
@@ -2806,42 +2393,12 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
     "C++",
     "Graf"
-   ]
-  },
-  {
-   "name": "TechnitiumSoftware/DnsServer",
-   "url": "https://github.com/TechnitiumSoftware/DnsServer",
-   "desc": "Technitium DNS Server",
-   "lang": "C#",
-   "stars": 10670,
-   "license": "GPL-3.0",
-   "topics": [
-    "cross-platform",
-    "dhcp-server",
-    "dns",
-    "dns-client",
-    "dns-over-https",
-    "dns-over-quic",
-    "dns-over-tls",
-    "dns-over-tor",
-    "dns-server",
-    "dotnet",
-    "privacy",
-    "technitium-dns-server"
-   ],
-   "pushed": "2026-12-05",
-   "cats": [],
-   "tags": [
-    "C#",
-    "CLI",
-    "Form",
-    "Gizlilik"
    ]
   },
   {
@@ -2863,7 +2420,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2889,7 +2446,7 @@
    ],
    "pushed": "2026-12-01",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "E-Ticaret",
@@ -2903,7 +2460,7 @@
    "url": "https://github.com/kanboard/kanboard",
    "desc": "Kanban project management software",
    "lang": "PHP",
-   "stars": 10027,
+   "stars": 10028,
    "license": "MIT",
    "topics": [
     "agile",
@@ -2914,53 +2471,12 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Kanban",
     "PHP",
     "Self-host"
-   ]
-  },
-  {
-   "name": "frappe/hrms",
-   "url": "https://github.com/frappe/hrms",
-   "desc": "Open Source HR and Payroll Software",
-   "lang": "Python",
-   "stars": 9323,
-   "license": "GPL-3.0",
-   "topics": [
-    "attendance",
-    "employee",
-    "erpnext",
-    "exits",
-    "frappe",
-    "frappe-framework",
-    "hcm",
-    "hr",
-    "hris",
-    "hrms",
-    "javascript",
-    "leave-management",
-    "onboarding",
-    "open-source",
-    "payroll",
-    "performance-management",
-    "pwa",
-    "python",
-    "recruitment",
-    "shift-management"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "ERP",
-    "Form",
-    "Python",
-    "İK"
    ]
   },
   {
@@ -2991,7 +2507,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3019,8 +2535,7 @@
    ],
    "pushed": "2026-12-18",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu",
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "Ajan",
@@ -3052,7 +2567,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3062,33 +2577,11 @@
    ]
   },
   {
-   "name": "heyform/heyform",
-   "url": "https://github.com/heyform/heyform",
-   "desc": "Open-Source Form Builder",
-   "lang": "TypeScript",
-   "stars": 9118,
-   "license": "AGPL-3.0",
-   "topics": [
-    "form",
-    "quiz",
-    "survey"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "Form",
-    "TypeScript"
-   ]
-  },
-  {
    "name": "ellite/Wallos",
    "url": "https://github.com/ellite/Wallos",
    "desc": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
    "lang": "PHP",
-   "stars": 9040,
+   "stars": 9044,
    "license": "GPL-3.0",
    "topics": [
     "budgeting",
@@ -3100,7 +2593,7 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3142,7 +2635,7 @@
    ],
    "pushed": "2026-12-19",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3189,7 +2682,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "CRM",
@@ -3234,7 +2727,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "CMS",
@@ -3250,7 +2743,7 @@
    "url": "https://github.com/tubearchivist/tubearchivist",
    "desc": "Your self hosted YouTube media server",
    "lang": "Python",
-   "stars": 8684,
+   "stars": 8685,
    "license": "GPL-3.0",
    "topics": [
     "archive",
@@ -3263,7 +2756,7 @@
    ],
    "pushed": "2026-12-19",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Arama",
@@ -3277,7 +2770,7 @@
    "url": "https://github.com/vendurehq/vendure",
    "desc": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
    "lang": "TypeScript",
-   "stars": 8663,
+   "stars": 8664,
    "license": "NOASSERTION",
    "topics": [
     "ecommerce",
@@ -3296,7 +2789,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "API",
@@ -3336,7 +2829,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "API",
@@ -3345,38 +2838,6 @@
     "Form",
     "Headless",
     "PHP"
-   ]
-  },
-  {
-   "name": "ntop/ntopng",
-   "url": "https://github.com/ntop/ntopng",
-   "desc": "Web-based Traffic and Cybersecurity Network Traffic Monitoring",
-   "lang": "Lua",
-   "stars": 8423,
-   "license": "GPL-3.0",
-   "topics": [
-    "cybersecurity",
-    "docker",
-    "ebpf",
-    "ipfix",
-    "kubernetes",
-    "netflow",
-    "network",
-    "ntopng",
-    "packet-analyser",
-    "packet-processing",
-    "realtime",
-    "sflow",
-    "snmp",
-    "traffic-monitoring"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [],
-   "tags": [
-    "Ağ",
-    "Docker",
-    "Güvenlik",
-    "Lua"
    ]
   },
   {
@@ -3398,7 +2859,7 @@
    ],
    "pushed": "2026-12-02",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "C++",
@@ -3411,7 +2872,7 @@
    "url": "https://github.com/Dolibarr/dolibarr",
    "desc": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
    "lang": "PHP",
-   "stars": 8000,
+   "stars": 7999,
    "license": "GPL-3.0",
    "topics": [
     "accounting",
@@ -3437,7 +2898,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3451,93 +2912,11 @@
    ]
   },
   {
-   "name": "Ylianst/MeshCentral",
-   "url": "https://github.com/Ylianst/MeshCentral",
-   "desc": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
-   "lang": "JavaScript",
-   "stars": 7948,
-   "license": "Apache-2.0",
-   "topics": [
-    "amt",
-    "file-transfer",
-    "intel-amt",
-    "kvm",
-    "remote-control",
-    "remote-desktop"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [],
-   "tags": [
-    "Ajan",
-    "Ağ",
-    "Form",
-    "JavaScript"
-   ]
-  },
-  {
-   "name": "aceberg/WatchYourLAN",
-   "url": "https://github.com/aceberg/WatchYourLAN",
-   "desc": "Lightweight network IP scanner written in Go. With notifications, history, export to Grafana",
-   "lang": "Go",
-   "stars": 7685,
-   "license": "MIT",
-   "topics": [
-    "arp-scan",
-    "arp-scanner",
-    "intrusion-detection",
-    "monitoring",
-    "network-security",
-    "self-hosted",
-    "selfhosted"
-   ],
-   "pushed": "2025-09-10",
-   "cats": [],
-   "tags": [
-    "Ağ",
-    "Go",
-    "Güvenlik",
-    "Self-host"
-   ]
-  },
-  {
-   "name": "netalertx/NetAlertX",
-   "url": "https://github.com/netalertx/NetAlertX",
-   "desc": "Centralized network visibility and continuous asset discovery.  Monitor devices, detect change, and stay aware across distributed networks.",
-   "lang": "Python",
-   "stars": 7547,
-   "license": "GPL-3.0",
-   "topics": [
-    "arp-scan",
-    "asset-management",
-    "dcim",
-    "ipam",
-    "network-analysis",
-    "network-automation",
-    "network-monitoring",
-    "network-security",
-    "networking",
-    "security",
-    "selfhosted",
-    "sysadmin",
-    "wifi-network",
-    "wifi-security"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [],
-   "tags": [
-    "Ağ",
-    "Güvenlik",
-    "Otomasyon",
-    "Python",
-    "Self-host"
-   ]
-  },
-  {
    "name": "GetPublii/Publii",
    "url": "https://github.com/GetPublii/Publii",
    "desc": "The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites.",
    "lang": "HTML",
-   "stars": 7439,
+   "stars": 7440,
    "license": "GPL-3.0",
    "topics": [
     "cms",
@@ -3563,7 +2942,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "CMS",
@@ -3579,7 +2958,7 @@
    "url": "https://github.com/ONLYOFFICE/DocumentServer",
    "desc": "ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and presentations, forms and PDF, fully compatible with Office Open XML formats: .docx, .xlsx, .pptx and enabling collaborative editing in real time.",
    "lang": "Shell",
-   "stars": 7229,
+   "stars": 7228,
    "license": "AGPL-3.0",
    "topics": [
     "collaboration",
@@ -3618,7 +2997,7 @@
    "url": "https://github.com/plasmicapp/plasmic",
    "desc": "Visual builder for React. Build apps, websites, and content. Integrate with your codebase.",
    "lang": "TypeScript",
-   "stars": 7207,
+   "stars": 7208,
    "license": "MIT",
    "topics": [
     "builder",
@@ -3642,7 +3021,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "CMS",
@@ -3654,52 +3033,11 @@
    ]
   },
   {
-   "name": "Gaurav-Gosain/tuios",
-   "url": "https://github.com/Gaurav-Gosain/tuios",
-   "desc": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
-   "lang": "Go",
-   "stars": 7028,
-   "license": "MIT",
-   "topics": [
-    "ai-agents",
-    "bubbletea",
-    "charm",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "developer-tools",
-    "go",
-    "golang",
-    "multiplexer",
-    "omarchy",
-    "ssh",
-    "terminal",
-    "terminal-emulator",
-    "terminal-multiplexer",
-    "tiling-window-manager",
-    "tmux-alternative",
-    "tui",
-    "window-manager",
-    "zellij-alternative"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "Go",
-    "TUI",
-    "Terminal"
-   ]
-  },
-  {
    "name": "gotson/komga",
    "url": "https://github.com/gotson/komga",
    "desc": "Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync and KOReader Sync support",
    "lang": "Kotlin",
-   "stars": 6953,
+   "stars": 6954,
    "license": "MIT",
    "topics": [
     "api",
@@ -3717,7 +3055,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -3733,7 +3071,7 @@
    "url": "https://github.com/CadQuery/cadquery",
    "desc": "A python parametric CAD scripting framework based on OCCT",
    "lang": "Python",
-   "stars": 6370,
+   "stars": 6373,
    "license": "NOASSERTION",
    "topics": [
     "3d",
@@ -3751,7 +3089,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Python"
@@ -3786,9 +3124,9 @@
     "typescript",
     "vue"
    ],
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3799,74 +3137,6 @@
     "Self-host",
     "TypeScript",
     "Vue"
-   ]
-  },
-  {
-   "name": "alexjustesen/speedtest-tracker",
-   "url": "https://github.com/alexjustesen/speedtest-tracker",
-   "desc": "Speedtest Tracker is a self-hosted application that monitors the performance and uptime of your internet connection.",
-   "lang": "PHP",
-   "stars": 6151,
-   "license": "MIT",
-   "topics": [
-    "dashboard",
-    "docker",
-    "hacktoberfest",
-    "laravel",
-    "speedtest",
-    "speedtest-cli",
-    "tracker",
-    "tracking"
-   ],
-   "pushed": "2026-12-12",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "CLI",
-    "Dashboard",
-    "Docker",
-    "Form",
-    "Hız Testi",
-    "PHP",
-    "Self-host"
-   ]
-  },
-  {
-   "name": "SuiteCRM/SuiteCRM",
-   "url": "https://github.com/SuiteCRM/SuiteCRM",
-   "desc": "SuiteCRM - Open source CRM for the world",
-   "lang": "PHP",
-   "stars": 5931,
-   "license": "AGPL-3.0",
-   "topics": [
-    "accounts",
-    "agplv3",
-    "cases",
-    "contacts",
-    "contracts",
-    "crm",
-    "documents",
-    "leads",
-    "multi-currency",
-    "multi-language-support",
-    "opportunities",
-    "php",
-    "portal",
-    "quotes",
-    "reports",
-    "suitecrm",
-    "workflow"
-   ],
-   "pushed": "2026-12-15",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "CRM",
-    "PHP",
-    "İş Akışı"
    ]
   },
   {
@@ -3888,7 +3158,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -3899,47 +3169,11 @@
    ]
   },
   {
-   "name": "fleetbase/fleetbase",
-   "url": "https://github.com/fleetbase/fleetbase",
-   "desc": "Modular logistics and supply chain operating system (LSOS)",
-   "lang": "JavaScript",
-   "stars": 5185,
-   "license": "AGPL-3.0",
-   "topics": [
-    "driver-app",
-    "fleet-management",
-    "freight-management",
-    "infrastructure",
-    "inventory-management",
-    "last-mile-delivery",
-    "logistics",
-    "ondemand",
-    "open-source",
-    "order-management",
-    "route-optimization",
-    "supply-chain-management",
-    "tracking-and-monitoring",
-    "transport-management-system",
-    "transportation",
-    "warehouse-management"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "Açık Kaynak",
-    "Depo",
-    "JavaScript"
-   ]
-  },
-  {
    "name": "xiangechen/chili3d",
    "url": "https://github.com/xiangechen/chili3d",
    "desc": "A browser-based 3D CAD for AI-assisted, parametric and direct modeling.",
    "lang": "TypeScript",
-   "stars": 5108,
+   "stars": 5109,
    "license": "AGPL-3.0",
    "topics": [
     "3d",
@@ -3957,7 +3191,7 @@
    ],
    "pushed": "2026-12-16",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -3979,7 +3213,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Finans",
@@ -4006,71 +3240,6 @@
    ]
   },
   {
-   "name": "antoniomika/sish",
-   "url": "https://github.com/antoniomika/sish",
-   "desc": "HTTP(S)/WS(S)/TCP Tunnels to localhost using only SSH.",
-   "lang": "Go",
-   "stars": 4831,
-   "license": "MIT",
-   "topics": [
-    "http",
-    "https",
-    "ngrok",
-    "serveo",
-    "ssh",
-    "tcp",
-    "tunnel",
-    "websockets"
-   ],
-   "pushed": "2026-12-18",
-   "cats": [],
-   "tags": [
-    "Go"
-   ]
-  },
-  {
-   "name": "OpenNMT/CTranslate2",
-   "url": "https://github.com/OpenNMT/CTranslate2",
-   "desc": "Fast inference engine for Transformer models",
-   "lang": "C++",
-   "stars": 4802,
-   "license": "MIT",
-   "topics": [
-    "avx",
-    "avx2",
-    "cpp",
-    "cuda",
-    "deep-learning",
-    "deep-neural-networks",
-    "gemm",
-    "inference",
-    "intrinsics",
-    "machine-translation",
-    "mkl",
-    "neon",
-    "neural-machine-translation",
-    "onednn",
-    "openmp",
-    "opennmt",
-    "parallel-computing",
-    "quantization",
-    "thrust",
-    "transformer-models"
-   ],
-   "pushed": "2026-12-20",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Ağ",
-    "C++",
-    "Form",
-    "Rust",
-    "Çeviri",
-    "İK"
-   ]
-  },
-  {
    "name": "blackcandy-org/blackcandy",
    "url": "https://github.com/blackcandy-org/blackcandy",
    "desc": "A self hosted music streaming server",
@@ -4090,7 +3259,7 @@
    ],
    "pushed": "2026-11-19",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -4104,7 +3273,7 @@
    "url": "https://github.com/solvespace/solvespace",
    "desc": "Parametric 2d/3d CAD",
    "lang": "C++",
-   "stars": 4303,
+   "stars": 4304,
    "license": "GPL-3.0",
    "topics": [
     "cad",
@@ -4112,7 +3281,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "C++"
@@ -4123,7 +3292,7 @@
    "url": "https://github.com/build123d/build123d",
    "desc": "A python CAD programming library",
    "lang": "Python",
-   "stars": 4239,
+   "stars": 4242,
    "license": "Apache-2.0",
    "topics": [
     "3d",
@@ -4137,57 +3306,11 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
     "Python"
-   ]
-  },
-  {
-   "name": "frappe/crm",
-   "url": "https://github.com/frappe/crm",
-   "desc": "Fully featured, open source CRM",
-   "lang": "JavaScript",
-   "stars": 4171,
-   "license": "AGPL-3.0",
-   "topics": [
-    "agent-first",
-    "agentic-crm",
-    "crm",
-    "crm-connections",
-    "crm-platform",
-    "crm-skill",
-    "crm-software",
-    "crm-solution",
-    "crm-system",
-    "customer",
-    "frappe",
-    "frappe-app",
-    "low-code",
-    "marketing",
-    "mcp",
-    "open-source",
-    "python",
-    "sales",
-    "vue",
-    "vuejs3"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "Ajan",
-    "Açık Kaynak",
-    "CRM",
-    "Form",
-    "JavaScript",
-    "Low-Code",
-    "MCP",
-    "Python",
-    "Skill",
-    "Vue"
    ]
   },
   {
@@ -4290,56 +3413,6 @@
    ]
   },
   {
-   "name": "apache/guacamole-server",
-   "url": "https://github.com/apache/guacamole-server",
-   "desc": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support.",
-   "lang": "C",
-   "stars": 4090,
-   "license": "Apache-2.0",
-   "topics": [
-    "c",
-    "guacamole",
-    "java",
-    "javascript",
-    "network-client",
-    "network-server"
-   ],
-   "pushed": "2026-12-15",
-   "cats": [],
-   "tags": [
-    "API",
-    "Ağ",
-    "C",
-    "CLI"
-   ]
-  },
-  {
-   "name": "OpnForm/OpnForm",
-   "url": "https://github.com/OpnForm/OpnForm",
-   "desc": "Beautiful Open-Source Form Builder",
-   "lang": "PHP",
-   "stars": 4084,
-   "license": "NOASSERTION",
-   "topics": [
-    "form",
-    "form-builder",
-    "laravel",
-    "marketing-tools",
-    "nuxt",
-    "open-source",
-    "saas"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "Form",
-    "PHP"
-   ]
-  },
-  {
    "name": "tremorlabs/tremor",
    "url": "https://github.com/tremorlabs/tremor",
    "desc": "Copy & Paste React components to build modern web applications. ",
@@ -4357,7 +3430,7 @@
    ],
    "pushed": "2025-10-10",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "AI",
@@ -4367,55 +3440,11 @@
    ]
   },
   {
-   "name": "espocrm/espocrm",
-   "url": "https://github.com/espocrm/espocrm",
-   "desc": "EspoCRM – Open Source CRM Application",
-   "lang": "PHP",
-   "stars": 3746,
-   "license": "AGPL-3.0",
-   "topics": [
-    "calendar",
-    "contacts",
-    "crm",
-    "crm-platform",
-    "crm-system",
-    "customer-portal",
-    "customer-support",
-    "customizable",
-    "documents",
-    "email-marketing",
-    "kanban",
-    "leads",
-    "open-source",
-    "php",
-    "platform",
-    "sales-automation",
-    "single-page-application",
-    "support"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "AI",
-    "Açık Kaynak",
-    "CRM",
-    "E-posta",
-    "Form",
-    "Kanban",
-    "OCR",
-    "Otomasyon",
-    "PHP",
-    "Takvim"
-   ]
-  },
-  {
    "name": "heroui-inc/heroui-native",
    "url": "https://github.com/heroui-inc/heroui-native",
    "desc": "📱Beautiful, fast and modern React Native UI library",
    "lang": "TypeScript",
-   "stars": 3737,
+   "stars": 3738,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -4428,9 +3457,9 @@
     "react-native",
     "ui-components"
    ],
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-22",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "React",
@@ -4484,7 +3513,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "JavaScript",
@@ -4504,7 +3533,7 @@
    "topics": [],
    "pushed": "2026-09-29",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Shell"
@@ -4562,7 +3591,7 @@
    ],
    "pushed": "2026-12-02",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -4574,7 +3603,7 @@
    "url": "https://github.com/croffasia/itsaplan",
    "desc": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
    "lang": "TypeScript",
-   "stars": 3453,
+   "stars": 3455,
    "license": "AGPL-3.0",
    "topics": [
     "agentic",
@@ -4600,7 +3629,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -4617,7 +3646,7 @@
    "url": "https://github.com/microweber/microweber",
    "desc": "Drag and Drop Website Builder and CMS with E-commerce",
    "lang": "HTML",
-   "stars": 3448,
+   "stars": 3449,
    "license": "MIT",
    "topics": [
     "cms",
@@ -4633,7 +3662,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "CMS",
@@ -4660,7 +3689,7 @@
    ],
    "pushed": "2026-08-29",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Not",
@@ -4697,59 +3726,12 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
     "Baskı",
     "JavaScript"
-   ]
-  },
-  {
-   "name": "SharpAI/DeepCamera",
-   "url": "https://github.com/SharpAI/DeepCamera",
-   "desc": "Open-Source AI Camera Skills Platform, AI NVR & CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, SmolVLM, LLaVA, YOLO26. LLM-powered agentic security camera agent — watches, understands, remembers & guards your home via Telegram, Discord or Slack. Pluggable AI skills. OpenAI, Google, Anthropic or local AI. Runs on Mac Mini & AI PC.",
-   "lang": "JavaScript",
-   "stars": 3169,
-   "license": "MIT",
-   "topics": [
-    "ai",
-    "ai-camera",
-    "ai-nvr",
-    "camera",
-    "cctv",
-    "computer-vision",
-    "deep-learning",
-    "face-recognition",
-    "home-assistant",
-    "home-security",
-    "llama-cpp",
-    "llm",
-    "local-ai",
-    "machine-learning",
-    "object-detection",
-    "python",
-    "raspberry-pi",
-    "security-camera",
-    "video-surveillance",
-    "vlm"
-   ],
-   "pushed": "2026-09-17",
-   "cats": [],
-   "tags": [
-    "AI",
-    "Ajan",
-    "Açık Kaynak",
-    "Form",
-    "Go",
-    "Güvenlik",
-    "JavaScript",
-    "Kamera",
-    "LLM",
-    "Python",
-    "Skill",
-    "Video",
-    "İK"
    ]
   },
   {
@@ -4772,7 +3754,7 @@
    ],
    "pushed": "2025-07-06",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "CLI",
@@ -4801,7 +3783,7 @@
    ],
    "pushed": "2026-09-05",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Açık Kaynak",
@@ -4830,7 +3812,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -4884,31 +3866,6 @@
    ]
   },
   {
-   "name": "lovasoa/whitebophir",
-   "url": "https://github.com/lovasoa/whitebophir",
-   "desc": "Online collaborative Whiteboard that is simple, free, easy to use and  to deploy",
-   "lang": "JavaScript",
-   "stars": 2706,
-   "license": "AGPL-3.0",
-   "topics": [
-    "art",
-    "collaborative",
-    "draw",
-    "education",
-    "javascript",
-    "teaching",
-    "whiteboard"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Beyaz Tahta",
-    "JavaScript"
-   ]
-  },
-  {
    "name": "sismics/docs",
    "url": "https://github.com/sismics/docs",
    "desc": "Lightweight document management system packed with all the features you can expect from big expensive solutions",
@@ -4932,7 +3889,7 @@
    ],
    "pushed": "2026-11-23",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Açık Kaynak",
@@ -4949,7 +3906,7 @@
    "url": "https://github.com/frappe/builder",
    "desc": "Craft beautiful websites effortlessly with an intuitive visual builder and publish them instantly",
    "lang": "Python",
-   "stars": 2540,
+   "stars": 2542,
    "license": "MIT",
    "topics": [
     "ai-website-builder",
@@ -4968,7 +3925,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -4986,7 +3943,7 @@
    "url": "https://github.com/metasfresh/metasfresh",
    "desc": "We do Open Source ERP - Fast, Flexible & Free Software to scale your Business.",
    "lang": "Java",
-   "stars": 2483,
+   "stars": 2484,
    "license": "",
    "topics": [
     "accounting",
@@ -5006,7 +3963,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -5041,118 +3998,6 @@
     "Go",
     "RSS",
     "Self-host"
-   ]
-  },
-  {
-   "name": "AntigmaLabs/ante",
-   "url": "https://github.com/AntigmaLabs/ante",
-   "desc": "Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code or Codex, with none of their dependencies or model constraints.",
-   "lang": "Rust",
-   "stars": 2462,
-   "license": "Apache-2.0",
-   "topics": [
-    "agent-harness",
-    "agent-runtime",
-    "agentic-coding",
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "coding-agent",
-    "inference",
-    "llm",
-    "local-llm",
-    "offline-first",
-    "rust",
-    "terminal",
-    "terminal-bench"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "LLM",
-    "Rust",
-    "Terminal"
-   ]
-  },
-  {
-   "name": "jeremyckahn/chitchatter",
-   "url": "https://github.com/jeremyckahn/chitchatter",
-   "desc": "Secure peer-to-peer chat that is serverless, decentralized, and ephemeral",
-   "lang": "TypeScript",
-   "stars": 2373,
-   "license": "GPL-2.0",
-   "topics": [
-    "chat",
-    "decentralized",
-    "end-to-end-encryption",
-    "ephemeral",
-    "p2p",
-    "peer-to-peer",
-    "privacy",
-    "react",
-    "serverless",
-    "trystero",
-    "video-conferencing",
-    "web-mesh",
-    "webrtc",
-    "webtorrent"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Gizlilik",
-    "React",
-    "Sohbet",
-    "TypeScript",
-    "Video"
-   ]
-  },
-  {
-   "name": "beelzebub-labs/beelzebub",
-   "url": "https://github.com/beelzebub-labs/beelzebub",
-   "desc": "A secure low code deception runtime framework, leveraging AI for system virtualization.",
-   "lang": "Go",
-   "stars": 2315,
-   "license": "GPL-3.0",
-   "topics": [
-    "acis",
-    "agentic-ai-security",
-    "cloudnative",
-    "cloudsecurity",
-    "cybersecurity",
-    "deception",
-    "decoys",
-    "framework",
-    "go",
-    "honeypot",
-    "llama",
-    "llm",
-    "llm-honeypot",
-    "llm-security",
-    "mcp",
-    "mcp-honeypot",
-    "preemptive-cybersecurity",
-    "research-project",
-    "security",
-    "whitehat"
-   ],
-   "pushed": "2026-12-17",
-   "cats": [],
-   "tags": [
-    "AI",
-    "Ajan",
-    "Arama",
-    "Go",
-    "Güvenlik",
-    "LLM",
-    "MCP",
-    "RAG"
    ]
   },
   {
@@ -5200,7 +4045,7 @@
    ],
    "pushed": "2026-03-08",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "JavaScript",
@@ -5213,7 +4058,7 @@
    "url": "https://github.com/injaneity/pi-computer-use",
    "desc": "Let Pi control your apps on MacOS & Windows",
    "lang": "TypeScript",
-   "stars": 2194,
+   "stars": 2196,
    "license": "MIT",
    "topics": [],
    "pushed": "2026-12-20",
@@ -5234,7 +4079,7 @@
    "topics": [],
    "pushed": "2025-10-13",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Shell"
@@ -5245,7 +4090,7 @@
    "url": "https://github.com/dune3d/dune3d",
    "desc": "3D CAD application",
    "lang": "C",
-   "stars": 2156,
+   "stars": 2157,
    "license": "GPL-3.0",
    "topics": [
     "3d",
@@ -5256,7 +4101,7 @@
    ],
    "pushed": "2026-12-16",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
@@ -5273,7 +4118,7 @@
    "topics": [],
    "pushed": "2026-11-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "HTML"
@@ -5340,47 +4185,12 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Not",
     "Self-host",
     "TypeScript"
-   ]
-  },
-  {
-   "name": "unstablebuild/rune",
-   "url": "https://github.com/unstablebuild/rune",
-   "desc": "a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.",
-   "lang": "Go",
-   "stars": 1966,
-   "license": "GPL-3.0",
-   "topics": [
-    "agent-orchestration",
-    "ai",
-    "cli",
-    "coding-agents",
-    "developer-tool",
-    "devtools",
-    "go",
-    "golang",
-    "ide",
-    "rune",
-    "terminal-multiplexer",
-    "text-editor",
-    "tmux",
-    "tui",
-    "workspace-manager"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [],
-   "tags": [
-    "AI",
-    "Ajan",
-    "CLI",
-    "Go",
-    "TUI",
-    "Terminal"
    ]
   },
   {
@@ -5420,9 +4230,9 @@
     "emberjs",
     "golang"
    ],
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-22",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Go",
@@ -5446,7 +4256,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Go",
@@ -5459,12 +4269,12 @@
    "url": "https://github.com/ingelibre/ingetrazo",
    "desc": "Traza como a mano: modelador 3D libre para arquitectura, ingeniería y diseño 3D. Linux, Windows y macOS. BIM e IFC con IngePresupuestos. Abre archivos .skp.",
    "lang": "Python",
-   "stars": 1785,
+   "stars": 1786,
    "license": "GPL-3.0",
    "topics": [],
    "pushed": "2026-12-20",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Python"
@@ -5475,7 +4285,7 @@
    "url": "https://github.com/FriesI23/mhabit",
    "desc": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
    "lang": "Dart",
-   "stars": 1772,
+   "stars": 1773,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -5501,7 +4311,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Açık Kaynak",
@@ -5510,47 +4320,6 @@
     "Gizlilik",
     "Go",
     "RAG"
-   ]
-  },
-  {
-   "name": "orangecoding/fredy",
-   "url": "https://github.com/orangecoding/fredy",
-   "desc": "❤️ Fredy - [F]ind [R]eal [E]state [D]amn Eas[y] - Fredy keeps searching for new apartments, houses, and flats in Europe on platforms like ImmoScout24, Immowelt, eBay Kleinanzeigen and instantly delivers the results to you via Slack, Telegram, Email, Discord or ntfy, so you can focus on the more important things in life ;)",
-   "lang": "JavaScript",
-   "stars": 1748,
-   "license": "Apache-2.0",
-   "topics": [
-    "appartment",
-    "appartments",
-    "crawler",
-    "ebay-kleinanzeigen",
-    "fredy",
-    "immobilien",
-    "immobilienscout24",
-    "immoscout24",
-    "immowelt",
-    "nodejs",
-    "puppeteer",
-    "real-estate",
-    "real-estate-search",
-    "self-hosted",
-    "telegrambots",
-    "web-scraping",
-    "wg-gesucht",
-    "wohnungssuche"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "API",
-    "Arama",
-    "E-posta",
-    "Form",
-    "JavaScript",
-    "Self-host"
    ]
   },
   {
@@ -5631,7 +4400,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Docker",
@@ -5657,7 +4426,7 @@
    ],
    "pushed": "2026-10-19",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "JavaScript"
@@ -5668,7 +4437,7 @@
    "url": "https://github.com/neon-mmd/websurfx",
    "desc": ":rocket: An open source alternative to searx which provides a modern-looking :sparkles:, lightning-fast :zap:, privacy respecting :disguised_face:, secure :lock: meta search engine",
    "lang": "Rust",
-   "stars": 1239,
+   "stars": 1238,
    "license": "AGPL-3.0",
    "topics": [
     "actix-web",
@@ -5715,7 +4484,7 @@
    "topics": [],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "JavaScript"
@@ -5736,65 +4505,6 @@
    "tags": [
     "AI",
     "TypeScript"
-   ]
-  },
-  {
-   "name": "cameraui/camera.ui",
-   "url": "https://github.com/cameraui/camera.ui",
-   "desc": "Local-first camera and NVR platform. Every camera you own. One app.",
-   "lang": "TypeScript",
-   "stars": 1187,
-   "license": "MIT",
-   "topics": [
-    "ai",
-    "camera-ui",
-    "cameras",
-    "cctv",
-    "detection",
-    "face-recognition",
-    "home-assistant",
-    "home-automation",
-    "homekit",
-    "homekit-secure-video",
-    "ip-camera",
-    "local-first",
-    "nvr",
-    "object-detection",
-    "onvif",
-    "rtsp",
-    "security-camera",
-    "surveillance",
-    "ui",
-    "video-surveillance"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [],
-   "tags": [
-    "AI",
-    "Form",
-    "Güvenlik",
-    "Kamera",
-    "Otomasyon",
-    "TypeScript",
-    "Video"
-   ]
-  },
-  {
-   "name": "spacedeck/spacedeck-open",
-   "url": "https://github.com/spacedeck/spacedeck-open",
-   "desc": "Spacedeck, a web based, real time, collaborative whiteboard application with rich media support",
-   "lang": "JavaScript",
-   "stars": 1142,
-   "license": "AGPL-3.0",
-   "topics": [],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Beyaz Tahta",
-    "JavaScript",
-    "Medya"
    ]
   },
   {
@@ -5845,7 +4555,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -5876,7 +4586,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Fatura",
@@ -5891,7 +4601,7 @@
    "url": "https://github.com/AVIDS2/memorix",
    "desc": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
    "lang": "TypeScript",
-   "stars": 1004,
+   "stars": 1006,
    "license": "Apache-2.0",
    "topics": [
     "agent-memory",
@@ -5951,7 +4661,7 @@
    ],
    "pushed": "2026-12-11",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
@@ -5960,70 +4670,11 @@
    ]
   },
   {
-   "name": "eduard256/Strix",
-   "url": "https://github.com/eduard256/Strix",
-   "desc": "Smart IP camera stream finder. Tests 102K+ URL patterns in 30 seconds. Supports 67K camera models. Generates ready Frigate/go2rtc configs.",
-   "lang": "HTML",
-   "stars": 969,
-   "license": "MIT",
-   "topics": [
-    "camera-discovery",
-    "cctv",
-    "dahua",
-    "docker",
-    "ffmpeg",
-    "frigate",
-    "go2rtc",
-    "golang",
-    "hikvision",
-    "home-assistant",
-    "home-automation",
-    "ip-camera",
-    "mjpeg",
-    "nvr",
-    "onvif",
-    "rtsp",
-    "self-hosted",
-    "selfhosted",
-    "surveillance",
-    "video-streaming"
-   ],
-   "pushed": "2026-08-24",
-   "cats": [],
-   "tags": [
-    "Docker",
-    "Go",
-    "HTML",
-    "Kamera",
-    "Otomasyon",
-    "Self-host",
-    "Video"
-   ]
-  },
-  {
-   "name": "orkunisitmak/nashi-app",
-   "url": "https://github.com/orkunisitmak/nashi-app",
-   "desc": "Independent open-source file toolkit inspired by Tangerine, with added web downloads, QR reading and editing workflows. / Tangerine’den ilham alan, yeni özelliklerle geliştirilen bağımsız açık kaynak dosya aracı.",
-   "lang": "Swift",
-   "stars": 943,
-   "license": "NOASSERTION",
-   "topics": [],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "Swift",
-    "İş Akışı"
-   ]
-  },
-  {
    "name": "mitcad/Mitcad",
    "url": "https://github.com/mitcad/Mitcad",
    "desc": "Free, open-source parametric 3D CAD for Windows, Linux and macOS. Imports many formats with their feature timeline.",
    "lang": "Rust",
-   "stars": 883,
+   "stars": 886,
    "license": "MIT",
    "topics": [
     "cad",
@@ -6035,37 +4686,12 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
     "Form",
     "Rust"
-   ]
-  },
-  {
-   "name": "ClaperCo/Claper",
-   "url": "https://github.com/ClaperCo/Claper",
-   "desc": "👋 The ultimate tool to interact with your audience",
-   "lang": "Elixir",
-   "stars": 843,
-   "license": "AGPL-3.0",
-   "topics": [
-    "audience-engagement",
-    "interaction",
-    "live",
-    "poll",
-    "powerpoint",
-    "presentation",
-    "public-speaking"
-   ],
-   "pushed": "2026-12-17",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "ERP",
-    "Elixir"
    ]
   },
   {
@@ -6101,7 +4727,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
@@ -6113,7 +4739,7 @@
    "url": "https://github.com/Moh4696/open-3d-skills",
    "desc": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI.",
    "lang": "JavaScript",
-   "stars": 819,
+   "stars": 820,
    "license": "MIT",
    "topics": [
     "3d",
@@ -6129,7 +4755,7 @@
    ],
    "pushed": "2026-11-30",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -6139,50 +4765,6 @@
     "Skill",
     "Video",
     "İK"
-   ]
-  },
-  {
-   "name": "dragonked2/alphacode",
-   "url": "https://github.com/dragonked2/alphacode",
-   "desc": "Free MIT AI coding agent —  bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.",
-   "lang": "Rust",
-   "stars": 797,
-   "license": "MIT",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "ai-coding",
-    "ai-coding-assistant",
-    "ai-tools",
-    "autonomous-agents",
-    "cli",
-    "code-assistant",
-    "coding-agent",
-    "developer-tools",
-    "free-ai",
-    "llm",
-    "llm-agent",
-    "no-api-key",
-    "ollama",
-    "openai-compatible",
-    "rust",
-    "terminal"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "API",
-    "Ajan",
-    "CLI",
-    "LLM",
-    "Otomasyon",
-    "Rust",
-    "Terminal"
    ]
   },
   {
@@ -6220,25 +4802,6 @@
    ]
   },
   {
-   "name": "teja2495/quick-search",
-   "url": "https://github.com/teja2495/quick-search",
-   "desc": "Universal search app for Android which can search apps, shortcuts, contacts, files, calendar events, notes, settings and the internet.",
-   "lang": "Kotlin",
-   "stars": 717,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Arama",
-    "Kotlin",
-    "Not",
-    "Takvim"
-   ]
-  },
-  {
    "name": "idempiere/idempiere",
    "url": "https://github.com/idempiere/idempiere",
    "desc": "iDempiere. Community Powered Enterprise.  Full Open Source Business Suite ERP/CRM/MFG/SCM/POS",
@@ -6261,7 +4824,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -6309,7 +4872,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Baskı",
@@ -6348,7 +4911,7 @@
    ],
    "pushed": "2026-12-18",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -6357,64 +4920,6 @@
     "LLM",
     "Python",
     "TypeScript"
-   ]
-  },
-  {
-   "name": "mrachinskiy/jewelcraft",
-   "url": "https://github.com/mrachinskiy/jewelcraft",
-   "desc": "Blender add-on for jewelry design",
-   "lang": "Python",
-   "stars": 626,
-   "license": "GPL-3.0",
-   "topics": [
-    "blender-addon",
-    "jewelry"
-   ],
-   "pushed": "2026-12-10",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Python"
-   ]
-  },
-  {
-   "name": "TimefoldAI/timefold-quickstarts",
-   "url": "https://github.com/TimefoldAI/timefold-quickstarts",
-   "desc": "Get started with Timefold quickstarts here. Optimize the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.",
-   "lang": "Java",
-   "stars": 619,
-   "license": "Apache-2.0",
-   "topics": [
-    "artificial-intelligence",
-    "constraint-programming",
-    "cvrp",
-    "employee-scheduling",
-    "gradle",
-    "java",
-    "job-shop-scheduling",
-    "kotlin",
-    "maintenance-scheduling",
-    "maven",
-    "operations-research",
-    "optimization-library",
-    "planning-algorithms",
-    "quarkus",
-    "resource-allocation",
-    "spring-boot",
-    "vehicle-routing-problem",
-    "vrptw"
-   ],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🧪 Diğer Araçlar",
-    "🏢 ERP & İşletme Yazılımları"
-   ],
-   "tags": [
-    "AI",
-    "Arama",
-    "Go",
-    "Java"
    ]
   },
   {
@@ -6438,12 +4943,12 @@
    "url": "https://github.com/jswysnemc/mark-shot",
    "desc": "Native screenshot, annotation, pin, local OCR and screen recording tool in Rust for Linux and Windows",
    "lang": "Rust",
-   "stars": 574,
+   "stars": 575,
    "license": "Apache-2.0",
    "topics": [],
    "pushed": "2026-12-20",
    "cats": [
-    "🧪 Diğer Araçlar"
+    "💻 Bilgisayar & İşletim Sistemi"
    ],
    "tags": [
     "OCR",
@@ -6455,7 +4960,7 @@
    "url": "https://github.com/apmantza/pi-lens",
    "desc": "Real-time code feedback for pi — LSP, linters, formatters, structural analysis",
    "lang": "TypeScript",
-   "stars": 566,
+   "stars": 567,
    "license": "MIT",
    "topics": [],
    "pushed": "2026-12-22",
@@ -6522,12 +5027,12 @@
    "url": "https://github.com/materializr-cad/materializr",
    "desc": "Open-source parametric 3D CAD for makers — constraint sketches, solid modeling, threads, SVG & text engraving, STL/STEP export. Android, iPad, Linux, Mac, Windows. Vibe coded.",
    "lang": "C++",
-   "stars": 475,
+   "stars": 476,
    "license": "GPL-3.0",
    "topics": [],
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -6568,49 +5073,10 @@
    ],
    "pushed": "2026-12-02",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Ruby"
-   ]
-  },
-  {
-   "name": "clearflask/clearflask",
-   "url": "https://github.com/clearflask/clearflask",
-   "desc": "Listen to your users during product development with ClearFlask",
-   "lang": "Java",
-   "stars": 454,
-   "license": "Apache-2.0",
-   "topics": [
-    "feedback",
-    "roadmap"
-   ],
-   "pushed": "2026-12-15",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Java"
-   ]
-  },
-  {
-   "name": "orkunisitmak/banana-studio",
-   "url": "https://github.com/orkunisitmak/banana-studio",
-   "desc": "A self-hosted AI media studio with an independent local macOS workspace. Bring your own API keys.",
-   "lang": "TypeScript",
-   "stars": 418,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "API",
-    "Medya",
-    "Self-host",
-    "TypeScript"
    ]
   },
   {
@@ -6623,30 +5089,10 @@
    "topics": [],
    "pushed": "2026-12-18",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "Rust"
-   ]
-  },
-  {
-   "name": "orkunisitmak/clipboardline",
-   "url": "https://github.com/orkunisitmak/clipboardline",
-   "desc": "ClipBoardLine: macOS and Windows clipboard shelves and local library, inspired by Tendedero with shared OCR search, folders, tags and image tools.",
-   "lang": "Swift",
-   "stars": 416,
-   "license": "NOASSERTION",
-   "topics": [],
-   "pushed": "2026-12-20",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Arama",
-    "CLI",
-    "Görsel",
-    "OCR",
-    "Swift"
    ]
   },
   {
@@ -6659,7 +5105,7 @@
    "topics": [],
    "pushed": "2026-12-21",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "C++"
@@ -6670,7 +5116,7 @@
    "url": "https://github.com/jasonsutter87/sketchcraft",
    "desc": "SketchCraft: free, open-source SketchUp alternative. Draw an outline. Push/Pull 3D modeler in Rust: desktop app, CLI and MCP server.",
    "lang": "Rust",
-   "stars": 346,
+   "stars": 348,
    "license": "MIT",
    "topics": [
     "3d-modeling",
@@ -6682,7 +5128,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -6707,7 +5153,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Konuşma",
@@ -6736,38 +5182,15 @@
    "url": "https://github.com/SessionLoops/PitchNet",
    "desc": "A lightweight pitch editor built with JUCE, featuring neural pitch detection and vocoder resynthesis for real-time preview.git",
    "lang": "C++",
-   "stars": 283,
+   "stars": 284,
    "license": "AGPL-3.0",
    "topics": [],
    "pushed": "2026-12-15",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "C++"
-   ]
-  },
-  {
-   "name": "firatkiral/pypeek",
-   "url": "https://github.com/firatkiral/pypeek",
-   "desc": "Peek screen recorder and screenshot with annotations",
-   "lang": "Python",
-   "stars": 281,
-   "license": "GPL-3.0",
-   "topics": [
-    "capture",
-    "gif",
-    "mp4",
-    "recorder",
-    "screen",
-    "screenshot"
-   ],
-   "pushed": "2024-04-10",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Python"
    ]
   },
   {
@@ -6780,7 +5203,7 @@
    "topics": [],
    "pushed": "2026-10-30",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Dart",
@@ -6841,7 +5264,7 @@
    "topics": [],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "JavaScript"
@@ -6863,7 +5286,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Rust"
@@ -6879,7 +5302,7 @@
    "topics": [],
    "pushed": "2026-11-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -6934,7 +5357,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -6970,7 +5393,7 @@
    "url": "https://github.com/fitchmultz/pi-codex-goal",
    "desc": "Give Pi a persistent goal so it keeps working until it finishes, needs input, or hits a token limit.",
    "lang": "TypeScript",
-   "stars": 212,
+   "stars": 213,
    "license": "MIT",
    "topics": [
     "codex",
@@ -7014,7 +5437,7 @@
    ],
    "pushed": "2026-12-01",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -7048,7 +5471,7 @@
    "url": "https://github.com/laurent512/opencalque",
    "desc": "Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for humans and AI agents.",
    "lang": "TypeScript",
-   "stars": 194,
+   "stars": 195,
    "license": "MIT",
    "topics": [
     "2d",
@@ -7066,7 +5489,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -7146,7 +5569,7 @@
    ],
    "pushed": "2026-12-13",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -7221,7 +5644,7 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -7307,7 +5730,7 @@
    "topics": [],
    "pushed": "2026-08-14",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Python"
@@ -7334,31 +5757,6 @@
     "Eklenti",
     "Lua",
     "Neovim"
-   ]
-  },
-  {
-   "name": "dpc/tau",
-   "url": "https://github.com/dpc/tau",
-   "desc": "Tau Coding Agent - like Pi, but twice as much",
-   "lang": "Rust",
-   "stars": 106,
-   "license": "MPL-2.0",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-harness",
-    "cli",
-    "unix"
-   ],
-   "pushed": "2026-12-22",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "CLI",
-    "Rust"
    ]
   },
   {
@@ -7439,87 +5837,11 @@
    ],
    "pushed": "2026-12-08",
    "cats": [
-    "🎨 UI Kütüphaneleri & Tasarım"
+    "⚛️ React Web & Mobil Uygulama"
    ],
    "tags": [
     "CLI",
     "TypeScript"
-   ]
-  },
-  {
-   "name": "starlightjulie/TwinnDroid",
-   "url": "https://github.com/starlightjulie/TwinnDroid",
-   "desc": "Run multiple copies of any Android app with separate logins. No root. Clone apps with custom names, icons and permissions, extract APKs, and theme it your way.",
-   "lang": "Java",
-   "stars": 95,
-   "license": "GPL-3.0",
-   "topics": [
-    "android",
-    "android-sandbox",
-    "apk-extractor",
-    "app-cloning",
-    "app-isolation",
-    "dual-apps",
-    "gplv3",
-    "jetpack-compose",
-    "kotlin",
-    "material3",
-    "multiple-accounts",
-    "no-root",
-    "open-source",
-    "parallel-apps",
-    "privacy",
-    "sandbox",
-    "shizuku",
-    "work-profile"
-   ],
-   "pushed": "2026-12-05",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "Gizlilik",
-    "Java",
-    "POS"
-   ]
-  },
-  {
-   "name": "mrlong0129/yominpost",
-   "url": "https://github.com/mrlong0129/yominpost",
-   "desc": "Self-hosted AI social media studio: one piece of material in, platform-native posts out. Format router, self-critique, pre-publish risk gate, real OAuth publishing. Web app + CLI + MCP server + agent skill.",
-   "lang": "Python",
-   "stars": 92,
-   "license": "MIT",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "content-generation",
-    "cursor",
-    "fastapi",
-    "mcp",
-    "postiz-alternative",
-    "python",
-    "scheduler",
-    "self-hosted",
-    "social-media"
-   ],
-   "pushed": "2026-10-05",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "API",
-    "Ajan",
-    "CLI",
-    "Form",
-    "MCP",
-    "Medya",
-    "POS",
-    "Python",
-    "Self-host",
-    "Skill"
    ]
   },
   {
@@ -7934,7 +6256,7 @@
    ],
    "pushed": "2026-12-02",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -7981,7 +6303,7 @@
    "topics": [],
    "pushed": "2023-01-19",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -8094,7 +6416,7 @@
    ],
    "pushed": "2026-12-19",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -8123,7 +6445,7 @@
    ],
    "pushed": "2026-10-13",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Form",
@@ -8231,12 +6553,56 @@
    ],
    "pushed": "2026-10-16",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "Arama",
     "CLI",
     "Rust"
+   ]
+  },
+  {
+   "name": "vargHQ/awesome-ai-video-agents",
+   "url": "https://github.com/vargHQ/awesome-ai-video-agents",
+   "desc": "A curated list of agent skills, MCP servers, APIs and open-source tools for making video with Claude Code, Codex and Grok, with install commands and examples. Updated daily.",
+   "lang": "TypeScript",
+   "stars": 18,
+   "license": "MIT",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "awesome",
+    "awesome-list",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "elevenlabs",
+    "ffmpeg",
+    "hyperframes",
+    "image-to-video",
+    "mcp",
+    "mcp-server",
+    "remotion",
+    "seedance",
+    "text-to-video",
+    "video-generation"
+   ],
+   "pushed": "2026-12-08",
+   "cats": [
+    "🎨 Görsel-Video-Ses-Animasyon"
+   ],
+   "tags": [
+    "AI",
+    "API",
+    "Ajan",
+    "Açık Kaynak",
+    "Görsel",
+    "MCP",
+    "Skill",
+    "TypeScript",
+    "Video"
    ]
   },
   {
@@ -8268,7 +6634,7 @@
    ],
    "pushed": "2026-10-16",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -8277,70 +6643,6 @@
     "Graf",
     "LLM",
     "Rust",
-    "TypeScript",
-    "Video"
-   ]
-  },
-  {
-   "name": "daybigo/starcil",
-   "url": "https://github.com/daybigo/starcil",
-   "desc": "Terminal workspace for AI coding agents: panes, tabs, workspaces and a CLI your agents can drive. By Xtarify.",
-   "lang": "Rust",
-   "stars": 18,
-   "license": "Apache-2.0",
-   "topics": [],
-   "pushed": "2026-09-05",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "CLI",
-    "Rust",
-    "Terminal"
-   ]
-  },
-  {
-   "name": "vargHQ/awesome-ai-video-agents",
-   "url": "https://github.com/vargHQ/awesome-ai-video-agents",
-   "desc": "A curated list of agent skills, MCP servers, APIs and open-source tools for making video with Claude Code, Codex and Grok, with install commands and examples. Updated daily.",
-   "lang": "TypeScript",
-   "stars": 17,
-   "license": "MIT",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-video",
-    "awesome",
-    "awesome-list",
-    "claude-code",
-    "claude-skills",
-    "codex",
-    "cursor",
-    "elevenlabs",
-    "ffmpeg",
-    "hyperframes",
-    "image-to-video",
-    "mcp",
-    "mcp-server",
-    "remotion",
-    "seedance",
-    "text-to-video",
-    "video-generation"
-   ],
-   "pushed": "2026-12-08",
-   "cats": [
-    "🎬 Ses & Müzik & Video"
-   ],
-   "tags": [
-    "AI",
-    "API",
-    "Ajan",
-    "Açık Kaynak",
-    "Görsel",
-    "MCP",
-    "Skill",
     "TypeScript",
     "Video"
    ]
@@ -8362,7 +6664,7 @@
    ],
    "pushed": "2026-11-27",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "Docker",
@@ -8393,7 +6695,7 @@
    ],
    "pushed": "2026-10-13",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "API",
@@ -8436,7 +6738,7 @@
    ],
    "pushed": "2026-12-03",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8447,23 +6749,21 @@
    ]
   },
   {
-   "name": "lizc2003/kloop",
-   "url": "https://github.com/lizc2003/kloop",
-   "desc": "A terminal coding agent written in Rust from scratch: messages/responses/chat wire protocols, permission-gated tools, a macOS seatbelt sandbox, MCP, sub-agents and code mode.",
-   "lang": "Rust",
-   "stars": 16,
-   "license": "Apache-2.0",
+   "name": "Gamma-Wallet/GammaERP",
+   "url": "https://github.com/Gamma-Wallet/GammaERP",
+   "desc": "Gamma ERP: an open-source ERP for small and medium businesses (AGPL-3.0)",
+   "lang": "C#",
+   "stars": 13,
+   "license": "AGPL-3.0",
    "topics": [],
    "pushed": "2026-12-22",
    "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
-    "Ajan",
-    "MCP",
-    "Rust",
-    "Sohbet",
-    "Terminal"
+    "Açık Kaynak",
+    "C#",
+    "ERP"
    ]
   },
   {
@@ -8485,30 +6785,12 @@
    ],
    "pushed": "2026-10-13",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
     "Açık Kaynak",
     "TypeScript"
-   ]
-  },
-  {
-   "name": "Gamma-Wallet/GammaERP",
-   "url": "https://github.com/Gamma-Wallet/GammaERP",
-   "desc": "Gamma ERP: an open-source ERP for small and medium businesses (AGPL-3.0)",
-   "lang": "C#",
-   "stars": 12,
-   "license": "AGPL-3.0",
-   "topics": [],
-   "pushed": "2026-12-21",
-   "cats": [
-    "🏢 ERP & İşletme Yazılımları"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "C#",
-    "ERP"
    ]
   },
   {
@@ -8538,7 +6820,7 @@
    "topics": [],
    "pushed": "2026-10-18",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8590,7 +6872,7 @@
    "topics": [],
    "pushed": "2026-12-11",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "HTML",
@@ -8634,7 +6916,7 @@
    ],
    "pushed": "2026-10-16",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -8655,7 +6937,7 @@
    "topics": [],
    "pushed": "2026-10-23",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8673,7 +6955,7 @@
    "topics": [],
    "pushed": "2025-04-17",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Python"
@@ -8689,7 +6971,7 @@
    "topics": [],
    "pushed": "2026-12-09",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "CLI",
@@ -8719,27 +7001,6 @@
     "Arama",
     "Gizlilik",
     "Python"
-   ]
-  },
-  {
-   "name": "Srinjoy-uWu/TickFlow",
-   "url": "https://github.com/Srinjoy-uWu/TickFlow",
-   "desc": "A free, open-source, local-first desktop task manager for Windows — inspired by TickTick Premium, with Kanban, Calendar, Habit Tracker, Pomodoro, Analytics, and built-in multi-LLM AI schedule planning.",
-   "lang": "TypeScript",
-   "stars": 4,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-12-08",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "Açık Kaynak",
-    "Kanban",
-    "LLM",
-    "Takvim",
-    "TypeScript"
    ]
   },
   {
@@ -8793,7 +7054,7 @@
    ],
    "pushed": "2026-11-29",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8825,7 +7086,7 @@
    ],
    "pushed": "2026-10-27",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8833,28 +7094,6 @@
     "Finans",
     "JavaScript",
     "React"
-   ]
-  },
-  {
-   "name": "sahilPadmani/whatsapp-mcp",
-   "url": "https://github.com/sahilPadmani/whatsapp-mcp",
-   "desc": "MCP server that gives AI agents safe access to WhatsApp: read, receive, reply, media and reactions, with encrypted storage and phone numbers that never leave the server.",
-   "lang": "TypeScript",
-   "stars": 4,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-11-26",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "Ajan",
-    "MCP",
-    "Medya",
-    "RAG",
-    "React",
-    "TypeScript"
    ]
   },
   {
@@ -8878,7 +7117,7 @@
    ],
    "pushed": "2026-11-01",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -8905,7 +7144,7 @@
    ],
    "pushed": "2026-10-21",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "CLI",
@@ -8940,7 +7179,7 @@
    ],
    "pushed": "2026-09-08",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -8975,7 +7214,7 @@
    ],
    "pushed": "2026-12-18",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "CLI",
@@ -9013,25 +7252,9 @@
    ],
    "pushed": "2026-11-18",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": []
-  },
-  {
-   "name": "megvadulthangya/awesome-rofi",
-   "url": "https://github.com/megvadulthangya/awesome-rofi",
-   "desc": "A huge collection of Rofi based custom Applets, Launchers & Powermenus.",
-   "lang": "Shell",
-   "stars": 3,
-   "license": "GPL-3.0",
-   "topics": [],
-   "pushed": "2026-01-16",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Shell"
-   ]
   },
   {
    "name": "wwknow/jpg-pdf-word",
@@ -9062,7 +7285,7 @@
    ],
    "pushed": "2026-12-16",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "AI",
@@ -9085,7 +7308,7 @@
    "topics": [],
    "pushed": "2026-12-10",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9194,7 +7417,7 @@
    ],
    "pushed": "2026-12-15",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -9214,7 +7437,7 @@
    "topics": [],
    "pushed": "2026-10-17",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9231,7 +7454,7 @@
    "topics": [],
    "pushed": "2026-10-06",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9249,7 +7472,7 @@
    "topics": [],
    "pushed": "2026-12-09",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -9284,22 +7507,6 @@
    ]
   },
   {
-   "name": "sxyazi/split-tabs.yazi",
-   "url": "https://github.com/sxyazi/split-tabs.yazi",
-   "desc": "",
-   "lang": "Lua",
-   "stars": 3,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-08-14",
-   "cats": [
-    "🖥 Ai IDE Arayüz - Terminal"
-   ],
-   "tags": [
-    "Lua"
-   ]
-  },
-  {
    "name": "SalomePlatform/salome-agent",
    "url": "https://github.com/SalomePlatform/salome-agent",
    "desc": "LLM harness and agent for SALOME platform (SHAPER/GEOM, SMESH)",
@@ -9309,7 +7516,7 @@
    "topics": [],
    "pushed": "2026-12-16",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Ajan",
@@ -9334,37 +7541,12 @@
    ],
    "pushed": "2026-12-17",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
     "Form",
     "Rust"
-   ]
-  },
-  {
-   "name": "nodaysidle/no-vector-days",
-   "url": "https://github.com/nodaysidle/no-vector-days",
-   "desc": "Desktop vector editor for Linux: shapes, Bézier pen, layers, SVG and PNG export. Native Wayland AppImage.",
-   "lang": "JavaScript",
-   "stars": 2,
-   "license": "MIT",
-   "topics": [
-    "appimage",
-    "bezier",
-    "electron",
-    "linux",
-    "svg",
-    "vector-editor",
-    "wayland"
-   ],
-   "pushed": "2026-10-23",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Görsel",
-    "JavaScript"
    ]
   },
   {
@@ -9392,9 +7574,9 @@
     "windows",
     "xml-to-pdf"
    ],
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Fatura",
@@ -9458,7 +7640,7 @@
    ],
    "pushed": "2026-12-15",
    "cats": [
-    "🛍 Shopify-Etsy-Ebay-Amazon"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -9494,44 +7676,11 @@
    ],
    "pushed": "2026-12-19",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
     "C#"
-   ]
-  },
-  {
-   "name": "VYLUXTECH/open-view",
-   "url": "https://github.com/VYLUXTECH/open-view",
-   "desc": "Open-source TradingView alternative: 11 chart types, replay, multi-chart, Pine-compatible scripting (OTScript), strategy backtester, unlimited webhook alerts, screener + market-wide script scan. Free forever.",
-   "lang": "TypeScript",
-   "stars": 2,
-   "license": "MIT",
-   "topics": [
-    "alerts",
-    "backtesting",
-    "charts",
-    "cryptocurrency",
-    "fintech",
-    "forex",
-    "lightweight-charts",
-    "open-source",
-    "pine-script",
-    "screener",
-    "stocks",
-    "technical-analysis",
-    "trading",
-    "tradingview"
-   ],
-   "pushed": "2026-11-28",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Açık Kaynak",
-    "TypeScript",
-    "Webhook"
    ]
   },
   {
@@ -9553,7 +7702,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -9595,7 +7744,7 @@
    "topics": [],
    "pushed": "2026-11-04",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9626,7 +7775,7 @@
    ],
    "pushed": "2026-11-01",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -9649,7 +7798,7 @@
    "topics": [],
    "pushed": "2026-12-22",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9680,7 +7829,7 @@
    ],
    "pushed": "2026-10-30",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -9701,7 +7850,7 @@
    "topics": [],
    "pushed": "2026-11-03",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -9731,7 +7880,7 @@
    ],
    "pushed": "2026-10-31",
    "cats": [
-    "🗂️ Dosya & Belge Yönetimi"
+    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
    ],
    "tags": [
     "MCP",
@@ -9749,7 +7898,7 @@
    "topics": [],
    "pushed": "2026-10-18",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9775,7 +7924,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -9793,7 +7942,7 @@
    "topics": [],
    "pushed": "2026-10-12",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9811,7 +7960,7 @@
    "topics": [],
    "pushed": "2026-10-12",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9839,7 +7988,7 @@
     "typescript",
     "webrtc"
    ],
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-22",
    "cats": [
     "🧪 Chat - Team Talk"
    ],
@@ -9916,7 +8065,7 @@
    ],
    "pushed": "2026-09-10",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9951,7 +8100,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🛒 E-Ticaret"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "Açık Kaynak",
@@ -9984,32 +8133,11 @@
    ],
    "pushed": "2026-09-05",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "RAG",
     "Site Kurucu",
-    "TypeScript"
-   ]
-  },
-  {
-   "name": "Dacasan/adwebcrm",
-   "url": "https://github.com/Dacasan/adwebcrm",
-   "desc": "Open, self-hostable multichannel CRM — WhatsApp, SMS, voice and email in one shared inbox. Next.js + Supabase. MIT.",
-   "lang": "TypeScript",
-   "stars": 2,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-11-09",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "AI",
-    "CRM",
-    "E-posta",
-    "Self-host",
-    "Ses",
     "TypeScript"
    ]
   },
@@ -10023,7 +8151,7 @@
    "topics": [],
    "pushed": "2026-12-05",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Rust"
@@ -10046,7 +8174,7 @@
    ],
    "pushed": "2026-11-29",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "PDF",
@@ -10063,7 +8191,7 @@
    "topics": [],
    "pushed": "2026-12-10",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "TypeScript"
@@ -10079,7 +8207,7 @@
    "topics": [],
    "pushed": "2026-12-15",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "CSS",
@@ -10096,7 +8224,7 @@
    "topics": [],
    "pushed": "2026-12-08",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Açık Kaynak",
@@ -10128,7 +8256,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -10151,7 +8279,7 @@
    "topics": [],
    "pushed": "2026-11-17",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -10161,24 +8289,6 @@
     "Muhasebe",
     "POS",
     "TypeScript"
-   ]
-  },
-  {
-   "name": "FireAgainAgain/tophoo-global-crm",
-   "url": "https://github.com/FireAgainAgain/tophoo-global-crm",
-   "desc": "Self-hosted CRM for B2B sales and project management",
-   "lang": "CSS",
-   "stars": 1,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-11-14",
-   "cats": [
-    "🧑‍💼 İK & CRM"
-   ],
-   "tags": [
-    "CRM",
-    "CSS",
-    "Self-host"
    ]
   },
   {
@@ -10212,7 +8322,7 @@
    ],
    "pushed": "2026-11-14",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -10245,22 +8355,6 @@
     "Rust",
     "Self-host",
     "Sohbet"
-   ]
-  },
-  {
-   "name": "blockmangotestaim/Multiclone",
-   "url": "https://github.com/blockmangotestaim/Multiclone",
-   "desc": "",
-   "lang": "Java",
-   "stars": 1,
-   "license": "",
-   "topics": [],
-   "pushed": "2026-10-31",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Java"
    ]
   },
   {
@@ -10333,7 +8427,7 @@
    "topics": [],
    "pushed": "2026-11-01",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "Eklenti",
@@ -10351,7 +8445,7 @@
    "topics": [],
    "pushed": "2026-10-28",
    "cats": [
-    "📊 Proje Yönetimi & Çalışma Alan"
+    "📊 Proje Yönetimi & Takip"
    ],
    "tags": [
     "AI",
@@ -10411,7 +8505,7 @@
    "topics": [],
    "pushed": "2026-10-16",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -10429,7 +8523,7 @@
    "topics": [],
    "pushed": "2026-10-18",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "Açık Kaynak",
@@ -10474,7 +8568,7 @@
    ],
    "pushed": "2026-10-14",
    "cats": [
-    "🎬 Ses & Müzik & Video"
+    "🎨 Görsel-Video-Ses-Animasyon"
    ],
    "tags": [
     "AI",
@@ -10493,7 +8587,7 @@
    "topics": [],
    "pushed": "2026-12-02",
    "cats": [
-    "🔒 2D - 3D Uygulama ve Paketler"
+    "🖥️ 2D-3D Modelleme & Teknik Resim"
    ],
    "tags": [
     "AI",
@@ -10511,7 +8605,7 @@
    "topics": [],
    "pushed": "2026-10-19",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -10550,7 +8644,7 @@
    "topics": [],
    "pushed": "2026-11-02",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -10569,7 +8663,7 @@
    "topics": [],
    "pushed": "2026-09-24",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -10613,7 +8707,7 @@
    ],
    "pushed": "2026-09-18",
    "cats": [
-    "🛍 Shopify-Etsy-Ebay-Amazon"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -10654,7 +8748,7 @@
    ],
    "pushed": "2026-09-27",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -10677,7 +8771,7 @@
    "topics": [],
    "pushed": "2026-09-14",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -10708,7 +8802,7 @@
    ],
    "pushed": "2026-09-09",
    "cats": [
-    "🛍 Shopify-Etsy-Ebay-Amazon"
+    "🛒 E-Ticaret Sistemleri"
    ],
    "tags": [
     "AI",
@@ -10717,26 +8811,6 @@
     "Form",
     "JavaScript",
     "Rust"
-   ]
-  },
-  {
-   "name": "robot-denny/NarlyFortuneTeller",
-   "url": "https://github.com/robot-denny/NarlyFortuneTeller",
-   "desc": "A coin-operated AI fortune teller for festivals. Coin -> Mic -> Speech-to-Text -> OpenAI -> Thermal Printer.",
-   "lang": "Python",
-   "stars": 1,
-   "license": "MIT",
-   "topics": [],
-   "pushed": "2026-09-29",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "AI",
-    "Baskı",
-    "Konuşma",
-    "Python",
-    "Termal"
    ]
   },
   {
@@ -10749,7 +8823,7 @@
    "topics": [],
    "pushed": "2026-09-08",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "AI",
@@ -10767,7 +8841,7 @@
    "topics": [],
    "pushed": "2026-09-08",
    "cats": [
-    "💰 Finans & Bütçe"
+    "💰 Kripto-Borsa-Yatırım"
    ],
    "tags": [
     "Açık Kaynak",
@@ -10806,7 +8880,7 @@
    ],
    "pushed": "2026-09-06",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
@@ -10831,37 +8905,10 @@
    "topics": [],
    "pushed": "2026-09-04",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "JavaScript"
-   ]
-  },
-  {
-   "name": "MiidayStudio-org/edura",
-   "url": "https://github.com/MiidayStudio-org/edura",
-   "desc": "Edura is a modern, high-performance EdTech web platform designed for interactive live learning, adaptive video streaming, collaborative whiteboards, and comprehensive course management.",
-   "lang": "TypeScript",
-   "stars": 1,
-   "license": "MIT",
-   "topics": [
-    "aws",
-    "jwt",
-    "livekit",
-    "lms",
-    "s3",
-    "webrtc",
-    "websocket"
-   ],
-   "pushed": "2026-09-20",
-   "cats": [
-    "🧪 Diğer Araçlar"
-   ],
-   "tags": [
-    "Beyaz Tahta",
-    "Form",
-    "TypeScript",
-    "Video"
    ]
   },
   {
@@ -10874,7 +8921,7 @@
    "topics": [],
    "pushed": "2026-08-30",
    "cats": [
-    "🌐 Web Sitesi Oluşturucu"
+    "🌐 Web Sitesi & Uygulama Kurma"
    ],
    "tags": [
     "PHP"
@@ -10890,7 +8937,7 @@
    "topics": [],
    "pushed": "2026-09-05",
    "cats": [
-    "🏢 ERP & İşletme Yazılımları"
+    "🏢 ERP & İşletme Otomasyon"
    ],
    "tags": [
     "AI",
