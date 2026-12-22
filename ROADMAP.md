@@ -38,6 +38,16 @@
 - `tara.py` sonuçlarında spam/crack filtresini güçlendirme (sürekli yeni desenler)
 - Duplicate/çok benzer repo tespiti (aynı işi yapan iki repoyu karşılaştırmalı öner)
 
+### 7. 🔍 İncelenecek: learnsphere-ai (CodeAtlas)
+- **Repo:** https://github.com/Ebinezer-cloud/learnsphere-ai (MIT, Node.js + Python statik analiz, Groq AI)
+- **Ne yapar:** GitHub repo içi derin analiz — mimari harita, bağımlılık/çağrı grafiği, kod kalitesi + güvenlik taraması, API & DB keşfi, değişim-etki analizi, çoklu repo karşılaştırma (dil dağılımı, boyut, karmaşıklık, paylaşılan paketler), rapor üretimi (HTML/MD/CSV/PDF)
+- **Neden incelenecek:**
+  - "repo incele: X" görevimizi derinleştirir (README okumanın ötesine geçer)
+  - Öneri motoru (#4) için çoklu repo karşılaştırma fikri altın değerinde
+  - ⚠️ GitHub arama/listeleme yapMAZ — yalnızca repo içi analiz; arama tarafına katkı yok
+- **İnceleme soruları:** Local Mode (API'siz) modu ne kadar işlevli? Bizim "repo incele" akışına nasıl bağlanır? Kod kalitesi, klonlayıp çalıştırılabilir mi?
+- ⚠️ ★1, tek kişi — üretim bağımlılığı yapma, referans/fikir kaynağı olarak kullan
+
 ## 💡 Fikir Kutusu (henüz sıralanmadı)
 - GitHub API rate limit takibi ve akıllı bekleme (zaten kısmen var)
 - Kategoriler için emoji tabanlı görsel etiketleme (mevcut — geliştirilebilir)
