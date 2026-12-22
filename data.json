@@ -2,23 +2,21 @@
  "updated": "2026-12-22",
  "lists": [
   "💻 Bilgisayar & İşletim Sistemi",
+  "📝 Not & Kişisel Uygulamalar",
+  "📝 Doküman, Ofis & PDF",
+  "🏢 İşletme Uygulamaları",
+  "🌐 Web & E-Ticaret Uygulamaları",
   "💰 Kripto-Borsa-Yatırım",
-  "📚 Kütüphane-Arşiv-Bilgi Yönetimi",
   "⚛️ React Web & Mobil Uygulama",
-  "🛒 E-Ticaret Sistemleri",
   "📊 Proje Yönetimi & Takip",
-  "🌐 Web Sitesi & Uygulama Kurma",
   "🎨 Görsel-Video-Ses-Animasyon",
-  "🏢 ERP & İşletme Otomasyon",
   "🖥️ 2D-3D Modelleme & Teknik Resim",
   "🔬 Açık Kaynak Takip & Araçlar",
-  "🗄️ Veritabanı & CMS",
   "💻 Kodlama & Geliştirici Araçları",
   "🧠 AI & LLM Dünyası",
   "🧩 Pi Coding Agent Ekosistemi",
   "🔍 Arama & RSS",
-  "🧪 Chat - Team Talk",
-  "📝 Doküman, Ofis & PDF"
+  "🧪 Chat - Team Talk"
  ],
  "repos": [
   {
@@ -26,7 +24,7 @@
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "lang": "",
-   "stars": 144266,
+   "stars": 144271,
    "license": "MIT",
    "topics": [
     "awesome-list",
@@ -52,7 +50,7 @@
    "url": "https://github.com/earendil-works/pi",
    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "lang": "TypeScript",
-   "stars": 128450,
+   "stars": 128457,
    "license": "MIT",
    "topics": [],
    "pushed": "2026-12-22",
@@ -74,7 +72,7 @@
    "url": "https://github.com/nexu-io/open-design",
    "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
    "lang": "TypeScript",
-   "stars": 113117,
+   "stars": 113118,
    "license": "Apache-2.0",
    "topics": [
     "agent-skills",
@@ -143,7 +141,7 @@
    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
    "desc": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
    "lang": "TypeScript",
-   "stars": 99517,
+   "stars": 99518,
    "license": "NOASSERTION",
    "topics": [
     "docker",
@@ -162,7 +160,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Docker",
@@ -177,7 +175,7 @@
    "url": "https://github.com/PaddlePaddle/PaddleOCR",
    "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
    "lang": "Python",
-   "stars": 94841,
+   "stars": 94842,
    "license": "Apache-2.0",
    "topics": [
     "ai4science",
@@ -196,7 +194,7 @@
    ],
    "pushed": "2026-12-03",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "AI",
@@ -214,7 +212,7 @@
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
    "lang": "Python",
-   "stars": 90417,
+   "stars": 90420,
    "license": "AGPL-3.0",
    "topics": [
     "agent",
@@ -257,7 +255,7 @@
    "url": "https://github.com/storytold/photocraft",
    "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
    "lang": "Rust",
-   "stars": 85545,
+   "stars": 85547,
    "license": "Apache-2.0",
    "topics": [
     "art",
@@ -308,7 +306,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "AI",
@@ -325,7 +323,7 @@
    "url": "https://github.com/remotion-dev/remotion",
    "desc": "🎥      Make videos programmatically with React",
    "lang": "TypeScript",
-   "stars": 80947,
+   "stars": 80950,
    "license": "NOASSERTION",
    "topics": [
     "javascript",
@@ -392,7 +390,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "AI",
@@ -533,7 +531,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -622,7 +620,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -648,7 +646,7 @@
    ],
    "pushed": "2025-11-20",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "OCR",
@@ -661,7 +659,7 @@
    "url": "https://github.com/paperless-ngx/paperless-ngx",
    "desc": "A community-supported supercharged document management system: scan, index and archive all your documents",
    "lang": "Python",
-   "stars": 49554,
+   "stars": 49555,
    "license": "GPL-3.0",
    "topics": [
     "ai",
@@ -679,7 +677,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "AI",
@@ -711,7 +709,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "AI",
@@ -760,7 +758,7 @@
    "url": "https://github.com/frappe/erpnext",
    "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
    "lang": "Python",
-   "stars": 42371,
+   "stars": 42372,
    "license": "GPL-3.0",
    "topics": [
     "accounting",
@@ -782,7 +780,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -812,7 +810,7 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "CMS",
@@ -860,7 +858,7 @@
    "url": "https://github.com/ahujasid/mcp-for-blender",
    "desc": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
    "lang": "Python",
-   "stars": 40719,
+   "stars": 40722,
    "license": "GPL-3.0",
    "topics": [
     "3d-modeling",
@@ -1002,7 +1000,7 @@
    "url": "https://github.com/medusajs/medusa",
    "desc": "The world's most flexible commerce platform for agents and developers",
    "lang": "TypeScript",
-   "stars": 37836,
+   "stars": 37838,
    "license": "NOASSERTION",
    "topics": [
     "ai-coding",
@@ -1019,7 +1017,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -1035,7 +1033,7 @@
    "url": "https://github.com/FreeCAD/FreeCAD",
    "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
    "lang": "C++",
-   "stars": 36810,
+   "stars": 36812,
    "license": "LGPL-2.1",
    "topics": [
     "3d",
@@ -1070,7 +1068,7 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "lang": "Rust",
-   "stars": 35964,
+   "stars": 35971,
    "license": "GPL-3.0",
    "topics": [
     "3d",
@@ -1195,7 +1193,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Bütçe",
@@ -1262,7 +1260,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -1385,7 +1383,7 @@
    "url": "https://github.com/zulip/zulip",
    "desc": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
    "lang": "Python",
-   "stars": 26534,
+   "stars": 26535,
    "license": "Apache-2.0",
    "topics": [
     "apache",
@@ -1435,7 +1433,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -1473,7 +1471,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Bütçe",
@@ -1488,7 +1486,7 @@
    "url": "https://github.com/zhouxiaoka/autoclip",
    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "lang": "Python",
-   "stars": 24844,
+   "stars": 24845,
    "license": "MIT",
    "topics": [
     "ai-agent",
@@ -1584,7 +1582,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "API",
@@ -1703,7 +1701,7 @@
    "url": "https://github.com/JuneYaooo/rea-video",
    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
    "lang": "Python",
-   "stars": 21077,
+   "stars": 21083,
    "license": "Apache-2.0",
    "topics": [
     "agent-skills",
@@ -1880,7 +1878,7 @@
    "url": "https://github.com/Sonarr/Sonarr",
    "desc": "Smart PVR for newsgroup and bittorrent users.",
    "lang": "C#",
-   "stars": 18131,
+   "stars": 18132,
    "license": "GPL-3.0",
    "topics": [],
    "pushed": "2026-12-21",
@@ -1958,7 +1956,7 @@
    "url": "https://github.com/alam00000/bentopdf",
    "desc": "The Privacy First PDF Toolkit",
    "lang": "JavaScript",
-   "stars": 16793,
+   "stars": 16794,
    "license": "AGPL-3.0",
    "topics": [
     "adobe-acrobat",
@@ -1984,7 +1982,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Docker",
@@ -2080,7 +2078,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -2102,7 +2100,7 @@
    "url": "https://github.com/genspark-ai/genoffice",
    "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
    "lang": "TypeScript",
-   "stars": 15691,
+   "stars": 15692,
    "license": "Apache-2.0",
    "topics": [
     "ai",
@@ -2278,7 +2276,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -2420,7 +2418,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2446,7 +2444,7 @@
    ],
    "pushed": "2026-12-01",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "E-Ticaret",
@@ -2507,7 +2505,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2567,7 +2565,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2593,7 +2591,7 @@
    ],
    "pushed": "2026-12-20",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2635,7 +2633,7 @@
    ],
    "pushed": "2026-12-19",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2682,7 +2680,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "CRM",
@@ -2727,7 +2725,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "CMS",
@@ -2789,7 +2787,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "API",
@@ -2829,7 +2827,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "API",
@@ -2898,7 +2896,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -2942,7 +2940,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "CMS",
@@ -3021,7 +3019,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "CMS",
@@ -3126,7 +3124,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3158,7 +3156,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -3204,7 +3202,7 @@
    "url": "https://github.com/securo-finance/securo",
    "desc": "a simple finance platform to help people and companies achieve their financial goals",
    "lang": "Python",
-   "stars": 4971,
+   "stars": 4972,
    "license": "AGPL-3.0",
    "topics": [
     "expense-tracker",
@@ -3213,7 +3211,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Finans",
@@ -3292,7 +3290,7 @@
    "url": "https://github.com/build123d/build123d",
    "desc": "A python CAD programming library",
    "lang": "Python",
-   "stars": 4242,
+   "stars": 4243,
    "license": "Apache-2.0",
    "topics": [
     "3d",
@@ -3662,7 +3660,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "CMS",
@@ -3754,7 +3752,7 @@
    ],
    "pushed": "2025-07-06",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "CLI",
@@ -3783,7 +3781,7 @@
    ],
    "pushed": "2026-09-05",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3889,7 +3887,7 @@
    ],
    "pushed": "2026-11-23",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Açık Kaynak",
@@ -3925,7 +3923,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -3963,7 +3961,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -4198,7 +4196,7 @@
    "url": "https://github.com/nicobailon/pi-web-access",
    "desc": "Web search and content extraction extension for Pi coding agent",
    "lang": "JavaScript",
-   "stars": 1934,
+   "stars": 1935,
    "license": "MIT",
    "topics": [
     "perplexity",
@@ -4232,7 +4230,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Go",
@@ -4357,7 +4355,7 @@
    "url": "https://github.com/tintinweb/pi-subagents",
    "desc": "Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ...",
    "lang": "TypeScript",
-   "stars": 1565,
+   "stars": 1566,
    "license": "MIT",
    "topics": [
     "ai-agents",
@@ -4400,7 +4398,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Docker",
@@ -4586,7 +4584,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Fatura",
@@ -4755,7 +4753,7 @@
    ],
    "pushed": "2026-11-30",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -4824,7 +4822,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -5073,7 +5071,7 @@
    ],
    "pushed": "2026-12-02",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Ruby"
@@ -5089,7 +5087,7 @@
    "topics": [],
    "pushed": "2026-12-18",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "Rust"
@@ -5105,7 +5103,7 @@
    "topics": [],
    "pushed": "2026-12-21",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "C++"
@@ -5182,7 +5180,7 @@
    "url": "https://github.com/SessionLoops/PitchNet",
    "desc": "A lightweight pitch editor built with JUCE, featuring neural pitch detection and vocoder resynthesis for real-time preview.git",
    "lang": "C++",
-   "stars": 284,
+   "stars": 285,
    "license": "AGPL-3.0",
    "topics": [],
    "pushed": "2026-12-15",
@@ -6256,7 +6254,7 @@
    ],
    "pushed": "2026-12-02",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -6303,7 +6301,7 @@
    "topics": [],
    "pushed": "2023-01-19",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -6445,7 +6443,7 @@
    ],
    "pushed": "2026-10-13",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "Form",
@@ -6553,7 +6551,7 @@
    ],
    "pushed": "2026-10-16",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "💻 Bilgisayar & İşletim Sistemi"
    ],
    "tags": [
     "Arama",
@@ -6695,7 +6693,7 @@
    ],
    "pushed": "2026-10-13",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "API",
@@ -6758,7 +6756,7 @@
    "topics": [],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -6785,7 +6783,7 @@
    ],
    "pushed": "2026-10-13",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "AI",
@@ -6872,7 +6870,7 @@
    "topics": [],
    "pushed": "2026-12-11",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "HTML",
@@ -6916,7 +6914,7 @@
    ],
    "pushed": "2026-10-16",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -6971,7 +6969,7 @@
    "topics": [],
    "pushed": "2026-12-09",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "CLI",
@@ -7086,7 +7084,7 @@
    ],
    "pushed": "2026-10-27",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -7117,7 +7115,7 @@
    ],
    "pushed": "2026-11-01",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -7144,7 +7142,7 @@
    ],
    "pushed": "2026-10-21",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "CLI",
@@ -7252,7 +7250,7 @@
    ],
    "pushed": "2026-11-18",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": []
   },
@@ -7285,7 +7283,7 @@
    ],
    "pushed": "2026-12-16",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "AI",
@@ -7576,7 +7574,7 @@
    ],
    "pushed": "2026-12-22",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Fatura",
@@ -7640,7 +7638,7 @@
    ],
    "pushed": "2026-12-15",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -7850,7 +7848,7 @@
    "topics": [],
    "pushed": "2026-11-03",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -7880,7 +7878,7 @@
    ],
    "pushed": "2026-10-31",
    "cats": [
-    "📚 Kütüphane-Arşiv-Bilgi Yönetimi"
+    "📝 Doküman, Ofis & PDF"
    ],
    "tags": [
     "MCP",
@@ -8065,7 +8063,7 @@
    ],
    "pushed": "2026-09-10",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8100,7 +8098,7 @@
    ],
    "pushed": "2026-12-21",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8133,7 +8131,7 @@
    ],
    "pushed": "2026-09-05",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "RAG",
@@ -8207,7 +8205,7 @@
    "topics": [],
    "pushed": "2026-12-15",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "CSS",
@@ -8279,7 +8277,7 @@
    "topics": [],
    "pushed": "2026-11-17",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8605,7 +8603,7 @@
    "topics": [],
    "pushed": "2026-10-19",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8644,7 +8642,7 @@
    "topics": [],
    "pushed": "2026-11-02",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8663,7 +8661,7 @@
    "topics": [],
    "pushed": "2026-09-24",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8707,7 +8705,7 @@
    ],
    "pushed": "2026-09-18",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8748,7 +8746,7 @@
    ],
    "pushed": "2026-09-27",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8771,7 +8769,7 @@
    "topics": [],
    "pushed": "2026-09-14",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8802,7 +8800,7 @@
    ],
    "pushed": "2026-09-09",
    "cats": [
-    "🛒 E-Ticaret Sistemleri"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8823,7 +8821,7 @@
    "topics": [],
    "pushed": "2026-09-08",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8841,7 +8839,7 @@
    "topics": [],
    "pushed": "2026-09-08",
    "cats": [
-    "💰 Kripto-Borsa-Yatırım"
+    "📝 Not & Kişisel Uygulamalar"
    ],
    "tags": [
     "Açık Kaynak",
@@ -8880,7 +8878,7 @@
    ],
    "pushed": "2026-09-06",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
@@ -8905,7 +8903,7 @@
    "topics": [],
    "pushed": "2026-09-04",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "JavaScript"
@@ -8921,7 +8919,7 @@
    "topics": [],
    "pushed": "2026-08-30",
    "cats": [
-    "🌐 Web Sitesi & Uygulama Kurma"
+    "🌐 Web & E-Ticaret Uygulamaları"
    ],
    "tags": [
     "PHP"
@@ -8937,7 +8935,7 @@
    "topics": [],
    "pushed": "2026-09-05",
    "cats": [
-    "🏢 ERP & İşletme Otomasyon"
+    "🏢 İşletme Uygulamaları"
    ],
    "tags": [
     "AI",
